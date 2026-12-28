@@ -9,7 +9,7 @@ export function AboutTeaser() {
         <Reveal>
           <div className="img-zoom relative min-h-[380px] overflow-hidden rounded-[2rem] border border-line shadow-sm lg:min-h-[520px]">
             <MediaCover
-              src="/images/about-team.png"
+              src="/images/about-team.jpg"
               alt="Ads House team in Rohtak, Haryana — digital marketing agency serving India"
               sizes="(max-width: 768px) 100vw, 50vw"
             />

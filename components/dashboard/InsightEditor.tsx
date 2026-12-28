@@ -31,7 +31,7 @@ export function InsightEditor({ initial }: { initial?: InsightForm | null }) {
     date: initial?.date || new Date().toISOString().slice(0, 10),
     readTime: initial?.readTime ?? "",
     category: initial?.category ?? "Insights",
-    image: initial?.image ?? "/images/insight-seo.png",
+    image: initial?.image ?? "/images/insight-seo.jpg",
     content: Array.isArray(initial?.content) ? initial.content.join("\n\n") : (initial?.content ?? ""),
     published: initial?.published !== false,
   });

@@ -29,7 +29,7 @@ export const metadata = createMetadata({
   description:
     "Ads House web development in India: fast Next.js websites, SEO architecture, conversion design, and custom software. Studio in Rohtak.",
   path: "/web-development",
-  image: "/images/service-web.png",
+  image: "/images/service-web.jpg",
   keywords: [
     "web development company India",
     "website development India",
@@ -60,7 +60,7 @@ export default function WebDevelopmentPage() {
             description:
               "Fast, SEO-ready Next.js websites and custom software for Indian brands.",
             path: "/web-development",
-            image: "/images/service-web.png",
+            image: "/images/service-web.jpg",
           }),
           ...(faqs.length ? [faqSchema(faqs)] : []),
         ]}
@@ -69,7 +69,7 @@ export default function WebDevelopmentPage() {
         eyebrow="Web development"
         title="Websites and software that sell while campaigns run."
         description="This is the engineering practice: Next.js marketing sites, Core Web Vitals, SEO architecture, and custom tools. Digital marketing, the full service catalogue, and the marketplace each have their own page."
-        image="/images/service-web.png"
+        image="/images/service-web.jpg"
         imageAlt="Web development by Ads House"
       />
       <PracticeNav />
@@ -82,6 +82,13 @@ export default function WebDevelopmentPage() {
           </h2>
           <p className="mt-4 leading-relaxed text-muted">
             {webService?.intro}
+          </p>
+          <p className="mt-4 leading-relaxed text-muted">
+            Most marketing sites fail in the same places: slow pages, thin service copy, no
+            tracking, and a contact path that dumps a raw form on sales. We build the site as the
+            page the ad, the Google result, and the WhatsApp link all land on. Speed, schema,
+            internal links, and a brief a salesperson can use are part of the first release, not a
+            later SEO project.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <ButtonLink href="/contact">
@@ -98,7 +105,7 @@ export default function WebDevelopmentPage() {
         </div>
         <div className="img-zoom relative h-[280px] overflow-hidden rounded-[2rem] border border-line md:h-[380px]">
           <MediaCover
-            src="/images/service-software.png"
+            src="/images/service-software.jpg"
             alt="Custom software and dashboards by Ads House"
             sizes="(max-width: 768px) 100vw, 50vw"
           />
@@ -111,6 +118,12 @@ export default function WebDevelopmentPage() {
           <h2 className="max-w-3xl font-display text-4xl text-sky-dark md:text-5xl">
             Speed, search, and a conversion path — then the software around it.
           </h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-muted">
+            A Next.js marketing site is the default when the job is to rank, load, and convert.
+            Custom software starts when the team needs a CRM, a portal, a dashboard, or an
+            internal tool the public site cannot carry. Both are scoped from the Rohtak studio
+            and can sit next to SEO, ads, and AI agents after launch.
+          </p>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {stack.map((item) => (
               <article key={item.label} className="rounded-2xl border border-line bg-card p-6">

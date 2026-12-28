@@ -18,7 +18,7 @@ export const metadata = createMetadata({
   description:
     "Ads House digital marketing services in India: SEO, Google Ads, Meta ads, brand building, websites, custom software, creative, and an influencer marketplace. Studio in Rohtak.",
   path: "/services",
-  image: "/images/service-performance.png",
+  image: "/images/service-digital-marketing.jpg",
   keywords: ["digital marketing services India", "SEO agency India", "Google Ads agency India"],
 });
 
@@ -64,6 +64,8 @@ export default function ServicesPage() {
         eyebrow="Services"
         title="Digital marketing services in India"
         description="SEO, Google Ads, Meta ads, brand, web, software, and the Influencer Marketplace — assembled around the number you need to move, not a menu of packages."
+        image="/images/service-digital-marketing.jpg"
+        imageAlt="Ads House digital marketing services"
       />
       <PracticeNav />
 

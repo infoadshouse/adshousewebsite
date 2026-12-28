@@ -70,7 +70,7 @@ export function canonicalUrl(path = "/"): string {
 }
 
 export function absoluteMediaUrl(path: string) {
-  if (!path) return `${siteConfig.url}/images/hero-visual.png`;
+  if (!path) return `${siteConfig.url}/images/hero-visual.jpg`;
   if (path.startsWith("http://") || path.startsWith("https://")) return path;
   return canonicalUrl(path);
 }

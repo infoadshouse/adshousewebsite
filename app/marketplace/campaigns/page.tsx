@@ -32,10 +32,19 @@ export default async function CampaignsPage() {
       />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <SectionEyebrow>Campaign marketplace</SectionEyebrow>
-        <h1 className="mb-8 font-display text-4xl font-extrabold text-sky-dark">Open campaigns</h1>
+        <h1 className="mb-4 font-display text-4xl font-extrabold text-sky-dark">Open campaigns</h1>
+        <p className="mb-8 max-w-3xl text-lg leading-relaxed text-muted">
+          Open campaigns are live briefs from businesses and agencies looking for local creators.
+          Each listing names the city, the niche, the platforms, the follower range, and the
+          budget so a creator can decide before applying. If nothing is open yet, create a
+          business or agency account and post the first brief from the dashboard. Ads House can
+          also run a managed creator campaign if you want the studio to shortlist and report.
+        </p>
         {campaigns.length === 0 ? (
           <p className="rounded-3xl border border-line bg-white p-8 text-muted">
-            No open campaigns yet. Businesses and agencies can post from the dashboard.
+            No open campaigns yet. Businesses and agencies can post from the dashboard after they
+            join the marketplace. Creators can complete a profile now so they are ready when the
+            first Rohtak or Haryana brief goes live.
           </p>
         ) : (
           <div className="grid gap-5 md:grid-cols-2">

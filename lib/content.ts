@@ -14,17 +14,35 @@ import { CaseStudy as CaseStudyModel } from "@/models/CaseStudy";
 import { Insight as InsightModel } from "@/models/Insight";
 import { Testimonial as TestimonialModel } from "@/models/Testimonial";
 
+const refreshedStockImages = new Set([
+  "/images/about-team.png",
+  "/images/service-performance.png",
+  "/images/service-web.png",
+  "/images/insight-seo.png",
+  "/images/insight-brand.png",
+  "/images/insight-performance.png",
+  "/images/work-fintech.png",
+]);
+
 function asInsight(doc: Record<string, unknown>): Insight & { id?: string; published?: boolean } {
+  const slug = String(doc.slug ?? "");
+  const storedImage = String(doc.image || "");
+  const staticImage = staticInsights.find((item) => item.slug === slug)?.image;
+  const image =
+    !storedImage || refreshedStockImages.has(storedImage)
+      ? staticImage || "/images/insight-seo.jpg"
+      : storedImage;
+
   return {
     id: String(doc._id ?? ""),
-    slug: String(doc.slug ?? ""),
+    slug,
     title: String(doc.title ?? ""),
     excerpt: String(doc.excerpt ?? ""),
     seoDescription: String(doc.seoDescription ?? ""),
     date: String(doc.date ?? ""),
     readTime: String(doc.readTime ?? "5 min"),
     category: String(doc.category ?? "Insights"),
-    image: String(doc.image || "/images/insight-seo.png"),
+    image,
     content: Array.isArray(doc.content) ? doc.content.map(String) : [],
     published: doc.published !== false,
   };

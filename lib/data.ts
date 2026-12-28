@@ -129,7 +129,7 @@ export const services: Service[] = [
     title: "Brand Building",
     short: "Identity that people remember — and pay a premium for.",
     outcome: "A brand system that makes you look inevitable in your category.",
-    image: "/images/service-brand.png",
+    image: "/images/service-brand.jpg",
     icon: "✦",
     h1: "Brand Building Agency in India",
     seoTitle: "Brand Building Agency in India",
@@ -180,7 +180,7 @@ export const services: Service[] = [
     title: "Performance Marketing",
     short: "Media that buys customers, not just clicks.",
     outcome: "Predictable pipeline from Google, Meta, and high-intent Indian demand.",
-    image: "/images/service-performance.png",
+    image: "/images/service-performance.jpg",
     icon: "▲",
     h1: "Ads Agency for Google Ads & Meta in India",
     seoTitle: "Google Ads & Meta Ads Agency in India",
@@ -239,7 +239,7 @@ export const services: Service[] = [
     title: "SEO",
     short: "Organic demand that compounds after the ads pause.",
     outcome: "Page-one visibility for the queries that become leads and revenue.",
-    image: "/images/insight-seo.png",
+    image: "/images/service-seo.jpg",
     icon: "⌕",
     h1: "SEO Agency in India",
     seoTitle: "SEO Agency in India",
@@ -294,7 +294,7 @@ export const services: Service[] = [
     title: "Marketing Strategy",
     short: "The plan before the spend. The reason after the results.",
     outcome: "A growth roadmap your team can actually execute.",
-    image: "/images/service-strategy.png",
+    image: "/images/service-strategy.jpg",
     icon: "◎",
     h1: "Marketing Strategy Agency in India",
     seoTitle: "Marketing Strategy Agency in India",
@@ -349,7 +349,7 @@ export const services: Service[] = [
     title: "Web Development",
     short: "Websites that load fast, rank, and convert.",
     outcome: "A high-performance site that sells while you sleep.",
-    image: "/images/service-web.png",
+    image: "/images/service-web.jpg",
     icon: "◈",
     h1: "Website Development Company in India",
     seoTitle: "Website Development Company in India",
@@ -404,7 +404,7 @@ export const services: Service[] = [
     title: "Custom Software",
     short: "Products and internal tools that scale the operation.",
     outcome: "Software that turns your process into an advantage.",
-    image: "/images/service-software.png",
+    image: "/images/service-software.jpg",
     icon: "▣",
     h1: "Custom Software Development Agency in India",
     seoTitle: "Custom Software Development in India",
@@ -459,7 +459,7 @@ export const services: Service[] = [
     title: "Creative & Content",
     short: "Work people stop for. Then act on.",
     outcome: "A content engine that feeds brand and performance.",
-    image: "/images/service-creative.png",
+    image: "/images/service-creative.jpg",
     icon: "◈",
     h1: "Creative & Content Agency in India",
     seoTitle: "Creative Agency in India",
@@ -514,7 +514,7 @@ export const services: Service[] = [
     title: "Influencer Marketplace",
     short: "Local creators and campaigns — matched by city, niche, and budget.",
     outcome: "The right influencer for the right business, in the right location.",
-    image: "/images/service-marketplace.png",
+    image: "/images/service-marketplace.jpg",
     icon: "◉",
     h1: "Influencer Marketplace for Ads in India",
     seoTitle: "Influencer Marketplace | Local Creator Ads",
@@ -1046,7 +1046,7 @@ export const insights: Insight[] = [
     date: "2026-09-17",
     readTime: "8 min",
     category: "Agency",
-    image: "/images/about-team.png",
+    image: "/images/about-team.jpg",
     seoDescription:
       "How to hire a digital marketing agency in India: SEO, Google Ads, Meta, branding, and websites. Questions that separate a growth partner from a package.",
     content: [
@@ -1066,7 +1066,7 @@ export const insights: Insight[] = [
     date: "2026-09-16",
     readTime: "7 min",
     category: "Performance",
-    image: "/images/service-performance.png",
+    image: "/images/service-performance.jpg",
     seoDescription:
       "Social media marketing in India: Meta ads, Instagram, Facebook, and Reels with a CAC job. How Ads House runs SMM versus a posting package.",
     content: [
@@ -1085,7 +1085,7 @@ export const insights: Insight[] = [
     date: "2026-08-18",
     readTime: "7 min",
     category: "Local",
-    image: "/images/service-performance.png",
+    image: "/images/service-performance.jpg",
     seoDescription:
       "What an ads agency in Rohtak should actually run: Google Ads, Meta ads, SEO, branding, and a site that converts — not a posting package.",
     content: [
@@ -1105,7 +1105,7 @@ export const insights: Insight[] = [
     date: "2026-06-12",
     readTime: "8 min",
     category: "SEO",
-    image: "/images/insight-seo.png",
+    image: "/images/insight-seo.jpg",
     seoDescription:
       "Learn how Indian brands rank on Google in 2026: E-E-A-T, Core Web Vitals, Hindi and English intent, local SEO, and content systems that convert.",
     content: [
@@ -1126,7 +1126,7 @@ export const insights: Insight[] = [
     date: "2026-04-28",
     readTime: "6 min",
     category: "Brand",
-    image: "/images/insight-brand.png",
+    image: "/images/insight-brand.jpg",
     seoDescription:
       "Why Indian D2C brands should invest in brand building instead of endless discounts. Positioning, creative, and pricing power from Ads House.",
     content: [
@@ -1145,7 +1145,7 @@ export const insights: Insight[] = [
     date: "2026-03-09",
     readTime: "7 min",
     category: "Performance",
-    image: "/images/insight-performance.png",
+    image: "/images/insight-performance.jpg",
     seoDescription:
       "A practical performance marketing playbook for Indian D2C: Google Ads, Meta ads, creative testing, CAC, ROAS, and conversion tracking.",
     content: [
@@ -1166,7 +1166,7 @@ export const insights: Insight[] = [
     date: "2026-07-18",
     readTime: "7 min",
     category: "Local",
-    image: "/images/about-team.png",
+    image: "/images/about-team.jpg",
     seoDescription:
       "How to choose a digital marketing agency in Rohtak, Haryana: SEO, Google Ads, branding, websites, and the questions that separate a growth partner from a package vendor.",
     content: [
@@ -1186,7 +1186,7 @@ export const insights: Insight[] = [
     date: "2026-05-21",
     readTime: "6 min",
     category: "SEO",
-    image: "/images/service-performance.png",
+    image: "/images/service-digital-marketing.jpg",
     seoDescription:
       "SEO vs Google Ads in India: when to invest in organic search, when to buy traffic, and how Ads House sequences both for CAC and pipeline.",
     content: [
@@ -1224,7 +1224,7 @@ export const insights: Insight[] = [
     date: "2026-01-20",
     readTime: "6 min",
     category: "SEO",
-    image: "/images/service-web.png",
+    image: "/images/service-seo.jpg",
     seoDescription:
       "Local SEO in India: Google Business Profile, NAP, reviews, and city pages. How Ads House helps Rohtak and metro service businesses rank in the map pack.",
     content: [

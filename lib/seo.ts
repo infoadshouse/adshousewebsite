@@ -18,7 +18,7 @@ export function createMetadata({
   title,
   description,
   path = "/",
-  image = "/images/hero-visual.png",
+  image = "/images/hero-visual.jpg",
   keywords,
   noIndex = false,
   absolute = false,

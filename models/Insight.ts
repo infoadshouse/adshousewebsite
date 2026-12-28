@@ -9,7 +9,7 @@ const insightSchema = new Schema(
     date: { type: String, required: true, trim: true },
     readTime: { type: String, default: "5 min" },
     category: { type: String, default: "Insights", trim: true },
-    image: { type: String, default: "/images/insight-seo.png" },
+    image: { type: String, default: "/images/insight-seo.jpg" },
     content: { type: [String], default: [] },
     published: { type: Boolean, default: true, index: true },
   },

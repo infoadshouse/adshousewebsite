@@ -13,7 +13,7 @@ export const metadata = createMetadata({
   description:
     "Ads House is a digital marketing and ads agency in India: branding, SEO, Google Ads, websites, and an influencer marketplace. Studio in Rohtak, Haryana.",
   path: "/about",
-  image: "/images/about-team.png",
+  image: "/images/about-team.jpg",
   keywords: ["about Ads House", "ads agency in India", "digital marketing company India"],
 });
 
@@ -38,7 +38,7 @@ export default function AboutPage() {
         eyebrow="About Ads House"
         title="A pan-India growth studio. Office in Rohtak."
         description="Ads House exists to make ambitious Indian brands impossible to ignore — and easy to buy from."
-        image="/images/about-team.png"
+        image="/images/about-team.jpg"
         imageAlt="Ads House team collaborating in the studio"
       />
 
@@ -55,6 +55,12 @@ export default function AboutPage() {
             Today we serve brands from our Rohtak studio — nationwide campaigns, and the Influencer
             Marketplace that matches local creators with businesses by city, niche, and budget.
           </p>
+          <p className="mt-4 leading-relaxed text-muted">
+            The work covers SEO, Google Ads, Meta ads, brand, websites, custom software, and custom
+            AI agents. A clinic in Rohtak, a coaching centre in Sonipat, and a D2C brand shipping
+            across India can brief the same team. The first conversation is always the number that
+            has to move: leads, appointments, ROAS, or repeat orders.
+          </p>
         </div>
         <div>
           <h2 className="font-display text-3xl font-bold text-sky-dark md:text-4xl">What we believe</h2>
@@ -66,6 +72,11 @@ export default function AboutPage() {
           <p className="mt-4 leading-relaxed text-muted">
             Why we exist: too many Indian brands are over-advertised and under-positioned. We are
             here to correct that — with work that looks expensive and performs like it.
+          </p>
+          <p className="mt-4 leading-relaxed text-muted">
+            Rankings cannot be sold. A like is not a lead. We would rather decline a vanity
+            campaign than report reach that never reached the sales desk. That is why retainers
+            start with a diagnosis, not a menu of monthly posts.
           </p>
         </div>
       </section>
@@ -84,7 +95,7 @@ export default function AboutPage() {
       <section className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-20 md:grid-cols-2 md:px-8">
         <div className="img-zoom relative h-[360px] overflow-hidden rounded-[2rem] border border-line shadow-sm">
           <MediaCover
-            src="/images/cta-studio.png"
+            src="/images/cta-studio.jpg"
             alt="Night view of the Ads House studio LED wall"
             sizes="(max-width: 768px) 100vw, 50vw"
           />
@@ -97,6 +108,12 @@ export default function AboutPage() {
             and why we can show ₹1 Cr+ of influenced revenue instead of a wall of awards nobody
             asked for.
           </p>
+          <p className="mt-4 leading-relaxed text-muted">
+            In practice that means a live audit of the offer, the site, the Google profile, and
+            the ads account before spend increases. If the landing page cannot convert, more
+            traffic is a cost. If local search is empty, a national Meta campaign will not fill
+            the appointment book. We name that constraint in the first reply.
+          </p>
         </div>
       </section>
 
@@ -104,7 +121,9 @@ export default function AboutPage() {
         <h2 className="font-display text-3xl font-bold text-sky-dark md:text-4xl">Where we work</h2>
           <p className="mt-4 max-w-2xl text-muted">
             Clients are across India. The only office is in Rohtak — the studio that runs SEO, ads,
-            brand, and the creator marketplace.
+            brand, and the creator marketplace. Nearby cities we regularly support include Hisar,
+            Sonipat, Panipat, Jhajjar, Bahadurgarh, and Bhiwani. Kickoffs can be in person here or
+            remote. Studio hours are Monday to Saturday, 10:00–19:00 IST.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link

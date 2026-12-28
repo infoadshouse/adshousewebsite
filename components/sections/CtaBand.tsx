@@ -20,7 +20,7 @@ export function CtaBand({ withForm = true }: { withForm?: boolean }) {
             </p>
             <div className="img-zoom relative mt-8 hidden h-56 overflow-hidden rounded-[1.6rem] border border-white/20 lg:block">
               <Image
-                src="/images/cta-studio.png"
+                src="/images/cta-studio.jpg"
                 alt="Ads House studio with campaign LED wall"
                 fill
                 sizes="50vw"

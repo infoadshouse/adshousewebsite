@@ -29,7 +29,7 @@ export const metadata = createMetadata({
   description:
     "Ads House is a digital marketing and ads agency in India. SEO, Google Ads, Meta ads, branding, websites, and an influencer marketplace — from our studio in Rohtak.",
   path: "/",
-  image: "/images/hero-visual.png",
+  image: "/images/hero-visual.jpg",
   absolute: true,
   keywords: [
     "Ads House",

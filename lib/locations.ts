@@ -29,6 +29,14 @@ export const locationHubFaqs = [
     q: "Do I need to be in Haryana to hire you?",
     a: "No. Rohtak is our only office and where the team sits. Campaigns, SEO, and websites are run from here for brands across India.",
   },
+  {
+    q: "Which nearby cities do you serve from this office?",
+    a: "Hisar, Sonipat, Panipat, Jhajjar, Bahadurgarh, and Bhiwani are regular service areas. Local work can be briefed in person. The same studio also runs national campaigns.",
+  },
+  {
+    q: "What can I hire from the Rohtak studio?",
+    a: "SEO, Google Ads, Meta ads, brand, websites, custom software, AI agents, and the creator marketplace. Many retainers start with one service. We still diagnose the bottleneck first.",
+  },
 ];
 
 export const locations: LocationPage[] = [

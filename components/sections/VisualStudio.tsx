@@ -3,12 +3,12 @@ import { Reveal } from "@/components/Reveal";
 import { SectionEyebrow } from "@/components/ui";
 
 const frames = [
-  { src: "/images/service-creative.png", alt: "On-set campaign production with cinematic lighting at Ads House", className: "md:col-span-2 md:row-span-2 min-h-[280px] md:min-h-[520px]" },
+  { src: "/images/service-creative.jpg", alt: "On-set campaign production with cinematic lighting at Ads House", className: "md:col-span-2 md:row-span-2 min-h-[280px] md:min-h-[520px]" },
   { src: "/images/work-food.png", alt: "Food campaign photography for an Indian QSR brand", className: "min-h-[220px]" },
   { src: "/images/work-edtech.png", alt: "Edtech campaign featuring Indian learners in a studio", className: "min-h-[220px]" },
-  { src: "/images/service-web.png", alt: "Website design mockups for a premium brand site", className: "min-h-[220px]" },
-  { src: "/images/service-software.png", alt: "Custom software and dashboard product design", className: "min-h-[220px]" },
-  { src: "/images/service-brand.png", alt: "Brand identity system with packaging and stationery", className: "md:col-span-2 min-h-[240px]" },
+  { src: "/images/service-web.jpg", alt: "Website design mockups for a premium brand site", className: "min-h-[220px]" },
+  { src: "/images/service-software.jpg", alt: "Custom software and dashboard product design", className: "min-h-[220px]" },
+  { src: "/images/service-brand.jpg", alt: "Brand identity system with packaging and stationery", className: "md:col-span-2 min-h-[240px]" },
 ];
 
 export function VisualStudio() {

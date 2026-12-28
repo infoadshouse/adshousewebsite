@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: LocationParams) {
     title: location.seoTitle,
     description: location.seoDescription,
     path: `/locations/${location.slug}`,
-    image: "/images/about-team.png",
+    image: "/images/about-team.jpg",
     keywords: [
       `ads agency in ${location.name}`,
       `digital marketing agency in ${location.name}`,

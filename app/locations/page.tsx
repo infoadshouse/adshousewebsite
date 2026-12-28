@@ -13,7 +13,7 @@ export const metadata = createMetadata({
   description:
     "Visit Ads House in Rohtak, Haryana — our only office. SEO, Google Ads, branding, and websites from this studio.",
   path: "/locations",
-  image: "/images/about-team.png",
+  image: "/images/about-team.jpg",
   keywords: ["Ads House Rohtak office", "digital marketing agency Rohtak"],
 });
 
@@ -47,9 +47,26 @@ export default function LocationsPage() {
         eyebrow="Office"
         title="Ads House studio in Rohtak"
         description={`Ads House is headquartered in ${siteConfig.address.locality}, ${siteConfig.address.region}. One office. SEO, ads, brand, and engineering under one roof.`}
-        image="/images/about-team.png"
+        image="/images/about-team.jpg"
         imageAlt="Ads House studio in Rohtak, Haryana — digital marketing agency serving India"
       />
+      <section className="mx-auto max-w-7xl px-5 pb-12 md:px-8">
+        <div className="max-w-3xl space-y-4 text-lg leading-relaxed text-muted">
+          <p>
+            Ads House keeps one office on purpose. Strategy, media, design, and engineering sit in
+            the same studio in Rohtak, Haryana. That is where briefs are read, campaigns are
+            planned, and Next.js sites are shipped. Brands across India hire the same team. Local
+            operators can sit with us in person.
+          </p>
+          <p>
+            Rohtak businesses compete in two markets at once. Local search still decides the
+            clinic appointment, the coaching enquiry, and the retail walk-in. National search and
+            paid social decide who scales beyond the city. From this studio we run both: Google
+            Business Profile and local pages for nearby demand, and SEO, Google Ads, and Meta ads
+            for brands selling across India.
+          </p>
+        </div>
+      </section>
       <section className="mx-auto max-w-7xl px-5 pb-20 md:px-8">
         <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {locations.map((location) => (
@@ -75,7 +92,46 @@ export default function LocationsPage() {
           ))}
         </div>
       </section>
-      <section className="mx-auto max-w-7xl px-5 pb-20 md:px-8">
+      <section className="bg-surface py-16">
+        <div className="mx-auto max-w-7xl px-5 md:px-8">
+          <h2 className="max-w-3xl font-display text-3xl font-extrabold text-sky-dark md:text-4xl">
+            What the Rohtak studio actually runs
+          </h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-muted">
+            The office page is not a list of satellite cities. It is the headquarters. From here
+            we brief SEO, Google Ads, Meta ads, brand, websites, custom software, AI agents, and
+            the creator marketplace. Nearby work often starts with local search and a site that
+            converts the call. National work uses the same operators, the same tracking, and the
+            same commercial KPIs.
+          </p>
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
+            <article className="rounded-3xl border border-line bg-card p-7">
+              <h3 className="font-display text-2xl font-bold text-sky-dark">In-person briefs</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted">
+                Book through the contact form. A studio visit is useful when we should see the
+                shop, clinic, or yard — not only the ads account. Hours are Monday to Saturday,
+                10:00–19:00 IST.
+              </p>
+            </article>
+            <article className="rounded-3xl border border-line bg-card p-7">
+              <h3 className="font-display text-2xl font-bold text-sky-dark">Nearby Haryana cities</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted">
+                Hisar, Sonipat, Panipat, Jhajjar, Bahadurgarh, and Bhiwani are regular service
+                areas. The work is still run from Rohtak. We do not open a second office to look
+                local on a map.
+              </p>
+            </article>
+            <article className="rounded-3xl border border-line bg-card p-7">
+              <h3 className="font-display text-2xl font-bold text-sky-dark">Pan-India campaigns</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted">
+                You do not need to be in Haryana to hire Ads House. Remote kickoffs use the same
+                diagnosis: the offer, the funnel, tracking, and the number that has to move.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section className="mx-auto max-w-7xl px-5 py-20 md:px-8">
         <h2 className="mb-8 font-display text-3xl font-extrabold text-sky-dark">
           Looking for a local partner?
         </h2>
