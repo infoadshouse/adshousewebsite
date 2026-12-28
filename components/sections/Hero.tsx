@@ -110,21 +110,76 @@ export async function Hero() {
             </div>
           </div>
 
-          <div className="relative mx-auto w-full max-w-[280px] sm:max-w-[300px] lg:max-w-[310px] xl:max-w-[320px] lg:justify-self-end">
-            <div className="pointer-events-none absolute -inset-8 rounded-[2.6rem] bg-[radial-gradient(circle,rgba(212,175,55,0.32),transparent_68%)]" />
-            <div className="relative overflow-hidden rounded-[1.7rem] border border-[#d4af37]/55 bg-[#080808] shadow-[0_28px_70px_rgba(0,0,0,0.55)]">
-              <video
-                className="aspect-[9/16] h-auto w-full object-cover"
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="auto"
-                aria-label="Ads House brand film"
-              >
-                <source src="/989067028_1798443917215382.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
+          <div className="relative mx-auto w-full max-w-[250px] sm:max-w-[270px] lg:max-w-[286px] xl:max-w-[300px] lg:justify-self-end">
+            <div
+              aria-hidden
+              className="pointer-events-none absolute left-1/2 top-1/2 h-[118%] w-[150%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(248,237,210,0.38)_0%,rgba(212,175,55,0.28)_36%,transparent_72%)] blur-3xl"
+            />
+            <div
+              aria-hidden
+              className="pointer-events-none absolute left-1/2 top-[46%] h-[78%] w-[92%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(255,244,214,0.34)_0%,rgba(212,175,55,0.18)_48%,transparent_74%)] blur-2xl"
+            />
+            <div className="relative mx-auto [perspective:1200px]">
+              <div className="relative origin-center lg:[transform:rotateY(-10deg)_rotateX(4deg)]">
+                <span
+                  aria-hidden
+                  className="absolute -left-[3px] top-[18%] h-8 w-[3px] rounded-l-[2px] bg-[#5a5140]"
+                />
+                <span
+                  aria-hidden
+                  className="absolute -left-[3px] top-[28%] h-12 w-[3px] rounded-l-[2px] bg-[#5a5140]"
+                />
+                <span
+                  aria-hidden
+                  className="absolute -left-[3px] top-[40%] h-12 w-[3px] rounded-l-[2px] bg-[#5a5140]"
+                />
+                <span
+                  aria-hidden
+                  className="absolute -right-[3px] top-[30%] h-16 w-[3px] rounded-r-[2px] bg-[#5a5140]"
+                />
+                <div
+                  className="relative rounded-[2.7rem] p-[10px] shadow-[0_32px_80px_rgba(0,0,0,0.62)]"
+                  style={{
+                    background:
+                      "linear-gradient(155deg, #4a4334 0%, #1a1712 26%, #0b0a08 58%, #2c271c 100%)",
+                    boxShadow:
+                      "inset 0 1px 0 rgba(248,237,210,0.28), inset 0 0 0 1px rgba(212,175,55,0.28), 0 32px 80px rgba(0,0,0,0.62)",
+                  }}
+                >
+                  <div className="relative overflow-hidden rounded-[2.15rem] bg-black">
+                    <div
+                      aria-hidden
+                      className="pointer-events-none absolute left-1/2 top-[9px] z-20 flex h-[22px] w-[92px] -translate-x-1/2 items-center justify-end rounded-full bg-[#050505] pr-2.5 shadow-[inset_0_0_0_1px_rgba(255,255,255,0.08)]"
+                    >
+                      <span className="h-2 w-2 rounded-full bg-[#1b2a44]" />
+                    </div>
+                    <div
+                      aria-hidden
+                      className="pointer-events-none absolute inset-x-0 top-0 z-10 h-14 bg-gradient-to-b from-black/40 to-transparent"
+                    />
+                    <video
+                      className="aspect-[9/16] h-auto w-full object-cover"
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                      preload="auto"
+                      aria-label="Ads House brand film"
+                    >
+                      <source src="/989067028_1798443917215382.mp4" type="video/mp4" />
+                      Your browser does not support the video tag.
+                    </video>
+                    <div
+                      aria-hidden
+                      className="pointer-events-none absolute bottom-[8px] left-1/2 z-20 h-[4px] w-[96px] -translate-x-1/2 rounded-full bg-white/80"
+                    />
+                    <div
+                      aria-hidden
+                      className="pointer-events-none absolute inset-0 rounded-[2.15rem] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.1)]"
+                    />
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
