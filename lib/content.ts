@@ -9,7 +9,7 @@ import {
 } from "@/lib/data";
 import { slugify } from "@/lib/marketplace/constants";
 import { tryConnectDb } from "@/lib/db";
-import { unsplash } from "@/lib/unsplash";
+import { localImageFromUnsplash } from "@/lib/unsplash";
 import { CaseStudy as CaseStudyModel } from "@/models/CaseStudy";
 import { Insight as InsightModel } from "@/models/Insight";
 import { Testimonial as TestimonialModel } from "@/models/Testimonial";
@@ -28,10 +28,11 @@ function asInsight(doc: Record<string, unknown>): Insight & { id?: string; publi
   const slug = String(doc.slug ?? "");
   const storedImage = String(doc.image || "");
   const staticImage = staticInsights.find((item) => item.slug === slug)?.image;
-  const image =
+  const image = localImageFromUnsplash(
     !storedImage || refreshedStockImages.has(storedImage)
       ? staticImage || "/images/insight-seo.jpg"
-      : storedImage;
+      : storedImage,
+  );
 
   return {
     id: String(doc._id ?? ""),
@@ -67,7 +68,7 @@ function asCaseStudy(doc: Record<string, unknown>): CaseStudy & { id?: string; p
     result: String(doc.result ?? ""),
     metric: String(doc.metric ?? ""),
     metricLabel: String(doc.metricLabel ?? ""),
-    image: String(doc.image || "/images/work-fashion.png"),
+    image: localImageFromUnsplash(String(doc.image || "/images/work-fashion.jpg")),
     year: String(doc.year ?? ""),
     services: Array.isArray(doc.services) ? doc.services.map(String) : [],
     stats,
@@ -89,7 +90,7 @@ function asTestimonial(doc: Record<string, unknown>): Testimonial & {
     location: String(doc.location ?? ""),
     quote: String(doc.quote ?? ""),
     result: String(doc.result ?? ""),
-    image: String(doc.image || "/images/testimonial-1.png"),
+    image: localImageFromUnsplash(String(doc.image || "/images/testimonial-kirti.jpg")),
     published: doc.published !== false,
     sortOrder: Number(doc.sortOrder ?? 0),
   };
