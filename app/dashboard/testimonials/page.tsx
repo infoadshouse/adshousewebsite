@@ -29,7 +29,7 @@ export default async function AdminTestimonialsPage() {
                 <p className="font-semibold text-sky-dark">{item.name}</p>
                 <p className="text-sm text-muted">
                   {item.published ? "Published" : "Draft"} · {item.location ? `${item.location} · ` : ""}
-                  {item.company} · {item.result}
+                  {item.company} · {item.year} · {item.result}
                 </p>
               </div>
               <span className="text-sm text-sky">Edit</span>

@@ -16,7 +16,7 @@ import { Testimonials } from "@/components/sections/Testimonials";
 import { TrustBar } from "@/components/sections/TrustBar";
 import { VisualStudio } from "@/components/sections/VisualStudio";
 import { SectionEyebrow } from "@/components/ui";
-import { faqs } from "@/lib/data";
+import { faqs, trustProof } from "@/lib/data";
 import { businessEntities, faqSchema, webPageSchema } from "@/lib/schema";
 import { createMetadata } from "@/lib/seo";
 import { defaultTitle } from "@/lib/site";
@@ -62,7 +62,7 @@ export default function HomePage() {
       <PracticeHub />
       <section className="mx-auto max-w-7xl px-5 pb-4 md:px-8">
         <p className="max-w-3xl text-base leading-relaxed text-muted md:text-lg">
-          <span className="font-semibold text-sky-dark">Who we serve.</span> Indian brands
+          <span className="font-semibold text-sky-dark">Who we serve.</span> {trustProof.line}{" "}
           nationwide — D2C, services, and founder-led companies. Local operators hire us as an{" "}
           <Link href="/locations/rohtak" className="font-semibold text-sky hover:underline">
             ads agency in Rohtak

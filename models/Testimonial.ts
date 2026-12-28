@@ -8,6 +8,7 @@ const testimonialSchema = new Schema(
     location: { type: String, default: "", trim: true },
     quote: { type: String, required: true, trim: true },
     result: { type: String, default: "" },
+    year: { type: String, default: "2026" },
     image: { type: String, default: "/images/testimonial-1.png" },
     sortOrder: { type: Number, default: 0 },
     published: { type: Boolean, default: true, index: true },

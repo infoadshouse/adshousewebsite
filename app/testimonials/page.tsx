@@ -4,6 +4,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { TestimonialBoard } from "@/components/sections/TestimonialBoard";
 import { listTestimonials } from "@/lib/content";
 import { breadcrumbSchema, itemListSchema } from "@/lib/schema";
+import { trustProof } from "@/lib/data";
 import { createMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
@@ -49,7 +50,8 @@ export default async function TestimonialsPage() {
           Brands around Delhi NCR, in their words
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-            Client stories from around Delhi NCR. Filter by city or read all six below.
+            Published client stories from {trustProof.line.toLowerCase()} around Delhi NCR. Filter
+            by city or read the notes below.
         </p>
         <div className="mt-6 max-w-3xl space-y-4 leading-relaxed text-muted">
           <p>

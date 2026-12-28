@@ -1,6 +1,6 @@
 import { AnimatedCounter } from "@/components/AnimatedCounter";
 import { Reveal } from "@/components/Reveal";
-import { stats, trustedBrands } from "@/lib/data";
+import { stats, trustedBrands, trustProof } from "@/lib/data";
 
 const goldTone = {
   value: "text-[#e8d5a3]",
@@ -55,7 +55,9 @@ export function TrustBar() {
             <p className="text-[11px] font-medium uppercase leading-tight tracking-[0.18em] text-sky">
               Trusted by
               <br />
-              growing brands
+              {trustProof.display} clients
+              <br />
+              & partners
             </p>
           </div>
           <div className="flex flex-1 flex-wrap items-center justify-between gap-x-8 gap-y-3">
@@ -67,6 +69,9 @@ export function TrustBar() {
                 {brand.name}
               </span>
             ))}
+            <span className="text-[1.15rem] font-extrabold tracking-tight text-sky-dark md:text-[1.35rem]">
+              {trustProof.display}
+            </span>
           </div>
         </div>
 

@@ -101,7 +101,7 @@ const faqs = [
   },
   {
     q: "Who should contact Ads House?",
-    a: "Founders, marketing leads, and operators who want pipeline they can measure — clinics, coaching centres, retail, real estate, D2C, and B2B firms in Rohtak, across Haryana, and the rest of India. We work with brands investing in growth, not vanity campaigns.",
+    a: "Founders, marketing leads, and operators who want pipeline they can measure — clinics, coaching centres, retail, real estate, D2C, and B2B firms in Rohtak, across Haryana, and the rest of India. We already work with 50+ clients and partners, and we take brands investing in growth, not vanity campaigns.",
   },
 ];
 

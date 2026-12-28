@@ -1,6 +1,7 @@
 import { MediaCover } from "@/components/MediaCover";
 import { Reveal } from "@/components/Reveal";
 import { ButtonLink, SectionEyebrow } from "@/components/ui";
+import { trustProof } from "@/lib/data";
 
 export function AboutTeaser() {
   return (
@@ -23,8 +24,8 @@ export function AboutTeaser() {
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-muted">
               Ads House exists because most agencies sell activity. We sell outcomes. We work with
-              Indian brands nationwide — brand, media, web, and product as one team — from a single
-              studio in Rohtak, Haryana.
+              {` ${trustProof.line.toLowerCase()} `}nationwide — brand, media, web, and product as
+              one team — from a single studio in Rohtak, Haryana.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-muted">
               We believe attention is rented. Preference is owned. Technology is how you scale both.

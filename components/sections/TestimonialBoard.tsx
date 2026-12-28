@@ -55,9 +55,9 @@ export function TestimonialBoard({ items }: { items: Testimonial[] }) {
                 <p className="text-sm text-muted">
                   {item.role}, {item.company}
                 </p>
-                {item.location ? (
-                  <p className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-sky">{item.location}</p>
-                ) : null}
+                <p className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-sky">
+                  {[item.location, item.year].filter(Boolean).join(" · ")}
+                </p>
               </div>
             </div>
             <blockquote className="mt-4 flex-1 text-[0.98rem] leading-relaxed text-sky-dark">

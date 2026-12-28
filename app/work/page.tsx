@@ -7,6 +7,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { listCaseStudies } from "@/lib/content";
 import { breadcrumbSchema, itemListSchema } from "@/lib/schema";
 import { createMetadata } from "@/lib/seo";
+import { trustProof } from "@/lib/data";
 import { siteConfig } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
@@ -42,7 +43,7 @@ export default async function WorkPage() {
       />
       <PageHero
         eyebrow="Work"
-        title="Fifteen local stories from around Delhi NCR"
+        title={`Published work from ${trustProof.line.toLowerCase()}`}
         description="Boutiques, clinics, kitchens, coaching centres, and yards in Rohtak, Gurugram, Noida, Faridabad, and nearby towns — not metro brand names."
         image={unsplashWork.fashion}
         imageAlt="Local fashion campaign produced by Ads House near Delhi NCR"
@@ -50,7 +51,9 @@ export default async function WorkPage() {
       <section className="mx-auto max-w-7xl px-5 pb-10 md:px-8">
         <div className="max-w-3xl space-y-4 text-lg leading-relaxed text-muted">
           <p>
-            These are programmes for independent businesses on the NCR belt. Numbers are appointments,
+            These published case studies sit inside a wider book of{" "}
+            {trustProof.line.toLowerCase()}. They are programmes for independent businesses on the
+            NCR belt. Numbers are appointments,
             enquiries, site visits, covers, and repeat orders. Brief a live account and we will say
             whether the first lever is ads, SEO, or the website.
           </p>

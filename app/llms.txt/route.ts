@@ -27,7 +27,7 @@ export async function GET() {
 - Phone: ${siteConfig.phone}
 
 ## About
-Ads House is a digital marketing and ads agency in India. We run SEO, Google Ads, Meta ads, branding, websites, and an influencer marketplace. The studio is in Rohtak, Haryana; clients are nationwide.
+Ads House is a digital marketing and ads agency in India, trusted by 50+ clients and partners. We run SEO, Google Ads, Meta ads, branding, websites, and an influencer marketplace. The studio is in Rohtak, Haryana; clients are nationwide.
 
 ## Practices
 - Digital marketing: ${siteConfig.url}/digital-marketing

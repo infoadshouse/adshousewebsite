@@ -2,6 +2,7 @@ import { MediaCover } from "@/components/MediaCover";
 import Link from "next/link";
 import { ArrowIcon, ButtonLink } from "@/components/ui";
 import { listTestimonials } from "@/lib/content";
+import { trustProof } from "@/lib/data";
 
 export async function Hero() {
   const testimonials = await listTestimonials();
@@ -97,11 +98,11 @@ export async function Hero() {
                   </span>
                 ))}
                 <span className="relative flex h-10 w-10 items-center justify-center rounded-full border-2 border-[#d4af37]/70 bg-sky text-[10px] font-bold shadow-sm">
-                  50+
+                  {trustProof.display}
                 </span>
               </div>
               <div>
-                <p className="text-sm font-semibold text-[var(--text)]">50+ Brands Trust Us</p>
+                <p className="text-sm font-semibold text-[var(--text)]">{trustProof.trustLine}</p>
                 <p className="mt-0.5 flex items-center gap-1.5 text-sm text-muted">
                   <span className="tracking-tight text-sky">★★★★★</span>
                   <span className="font-semibold text-[var(--text)]">4.9/5</span>

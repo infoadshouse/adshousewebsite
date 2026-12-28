@@ -13,6 +13,7 @@ type Item = {
   location?: string;
   quote: string;
   result: string;
+  year?: string;
   image: string;
   sortOrder?: number;
   published?: boolean;
@@ -29,6 +30,7 @@ export function TestimonialEditor({ initial }: { initial?: Item | null }) {
     location: initial?.location ?? "",
     quote: initial?.quote ?? "",
     result: initial?.result ?? "",
+    year: initial?.year || "2026",
     image: initial?.image ?? "/images/testimonial-1.png",
     sortOrder: String(initial?.sortOrder ?? 0),
     published: initial?.published !== false,
@@ -81,6 +83,10 @@ export function TestimonialEditor({ initial }: { initial?: Item | null }) {
       <label className="block text-sm">
         <span className="mb-1 block text-xs font-semibold uppercase text-muted">Result line</span>
         <input className="w-full rounded-xl border border-line px-3 py-2" value={form.result} onChange={(e) => setForm({ ...form, result: e.target.value })} />
+      </label>
+      <label className="block text-sm">
+        <span className="mb-1 block text-xs font-semibold uppercase text-muted">Year (2026 or later)</span>
+        <input className="w-full rounded-xl border border-line px-3 py-2" value={form.year} onChange={(e) => setForm({ ...form, year: e.target.value })} />
       </label>
       <label className="block text-sm">
         <span className="mb-1 block text-xs font-semibold uppercase text-muted">Order</span>

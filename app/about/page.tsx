@@ -3,7 +3,7 @@ import { MediaCover } from "@/components/MediaCover";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { CtaBand } from "@/components/sections/CtaBand";
-import { teamPrinciples } from "@/lib/data";
+import { teamPrinciples, trustProof } from "@/lib/data";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { createMetadata } from "@/lib/seo";
 import { officeAddressLines, siteConfig } from "@/lib/site";
@@ -52,8 +52,9 @@ export default function AboutPage() {
             the website, the funnel, and the product after the ads started working.
           </p>
           <p className="mt-4 leading-relaxed text-muted">
-            Today we serve brands from our Rohtak studio — nationwide campaigns, and the Influencer
-            Marketplace that matches local creators with businesses by city, niche, and budget.
+            Today we serve {trustProof.line.toLowerCase()} from our Rohtak studio — nationwide
+            campaigns, and the Influencer Marketplace that matches local creators with businesses by
+            city, niche, and budget.
           </p>
           <p className="mt-4 leading-relaxed text-muted">
             The work covers SEO, Google Ads, Meta ads, brand, websites, custom software, and custom
@@ -105,8 +106,8 @@ export default function AboutPage() {
           <p className="mt-4 leading-relaxed text-muted">
             Diagnose the bottleneck. Build the system. Launch with tracking. Optimise without ego.
             Scale only what the unit economics can carry. That methodology is why retainers last —
-            and why we can show ₹1 Cr+ of influenced revenue instead of a wall of awards nobody
-            asked for.
+            and why {trustProof.line.toLowerCase()} trust the work, with ₹1 Cr+ of influenced
+            revenue instead of a wall of awards nobody asked for.
           </p>
           <p className="mt-4 leading-relaxed text-muted">
             In practice that means a live audit of the offer, the site, the Google profile, and

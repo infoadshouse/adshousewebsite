@@ -3,6 +3,7 @@ import { Reveal } from "@/components/Reveal";
 import { MediaCover } from "@/components/MediaCover";
 import { ButtonLink, SectionEyebrow } from "@/components/ui";
 import { listCaseStudies } from "@/lib/content";
+import { trustProof } from "@/lib/data";
 import { siteConfig } from "@/lib/site";
 
 export async function FeaturedWork({ limit = 3 }: { limit?: number }) {
@@ -18,11 +19,12 @@ export async function FeaturedWork({ limit = 3 }: { limit?: number }) {
               Proof over promises.
             </h2>
             <p className="mt-4 text-lg text-muted">
-            Client. Challenge. Solution. Result — for independent businesses around Delhi NCR.
+            Client. Challenge. Solution. Result — published work from {trustProof.line.toLowerCase()}.
+
             </p>
           </div>
           <ButtonLink href="/work" variant="ghost">
-          All 15 case studies
+          All case studies
           </ButtonLink>
         </div>
 

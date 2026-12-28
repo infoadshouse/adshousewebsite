@@ -2,6 +2,7 @@ import Link from "next/link";
 import { SectionEyebrow } from "@/components/ui";
 import { TestimonialBoard } from "@/components/sections/TestimonialBoard";
 import { listTestimonials } from "@/lib/content";
+import { trustProof } from "@/lib/data";
 
 export async function Testimonials() {
   const testimonials = await listTestimonials();
@@ -14,7 +15,8 @@ export async function Testimonials() {
             Impact, in their words.
           </h2>
           <p className="mt-4 text-lg text-muted">
-            Studios, clinics, kitchens, and local brands from Rohtak to Gurugram, Noida, and the NCR belt.
+            Published notes from {trustProof.line.toLowerCase()} — studios, clinics, kitchens, and
+            local brands from Rohtak to Gurugram, Noida, and the NCR belt.
           </p>
         </div>
         <Link href="/testimonials" className="text-sm font-semibold text-sky hover:text-sky-dark">

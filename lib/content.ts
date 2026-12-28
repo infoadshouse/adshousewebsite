@@ -2,6 +2,7 @@ import mongoose from "mongoose";
 import {
   caseStudies as staticCaseStudies,
   insights as staticInsights,
+  publicYear,
   testimonials as staticTestimonials,
   type CaseStudy,
   type Insight,
@@ -69,7 +70,7 @@ function asCaseStudy(doc: Record<string, unknown>): CaseStudy & { id?: string; p
     metric: String(doc.metric ?? ""),
     metricLabel: String(doc.metricLabel ?? ""),
     image: localImageFromUnsplash(String(doc.image || "/images/work-fashion.jpg")),
-    year: String(doc.year ?? ""),
+    year: publicYear(doc.year),
     services: Array.isArray(doc.services) ? doc.services.map(String) : [],
     stats,
     story: Array.isArray(doc.story) ? doc.story.map(String) : [],
@@ -90,6 +91,7 @@ function asTestimonial(doc: Record<string, unknown>): Testimonial & {
     location: String(doc.location ?? ""),
     quote: String(doc.quote ?? ""),
     result: String(doc.result ?? ""),
+    year: publicYear(doc.year),
     image: localImageFromUnsplash(String(doc.image || "/images/testimonial-kirti.jpg")),
     published: doc.published !== false,
     sortOrder: Number(doc.sortOrder ?? 0),
@@ -133,10 +135,14 @@ async function seedCaseStudiesIfEmpty() {
       () => CaseStudyModel.countDocuments(),
       () =>
         CaseStudyModel.insertMany(
-          staticCaseStudies.map((item) => ({ ...item, published: true })),
+          staticCaseStudies.map((item) => ({ ...item, year: publicYear(item.year), published: true })),
           { ordered: false },
         ),
     ),
+  );
+  await CaseStudyModel.updateMany(
+    { $or: [{ year: { $exists: false } }, { year: "" }, { year: { $lt: "2026" } }] },
+    { $set: { year: "2026" } },
   );
 }
 
@@ -146,7 +152,12 @@ async function seedTestimonialsIfEmpty() {
       () => TestimonialModel.countDocuments(),
       () =>
         TestimonialModel.insertMany(
-          staticTestimonials.map((item, index) => ({ ...item, published: true, sortOrder: index })),
+          staticTestimonials.map((item, index) => ({
+            ...item,
+            year: publicYear(item.year),
+            published: true,
+            sortOrder: index,
+          })),
           { ordered: false },
         ),
     );
@@ -167,6 +178,10 @@ async function seedTestimonialsIfEmpty() {
     ]);
     const extra = dupes.flatMap((group) => group.ids.slice(1));
     if (extra.length) await TestimonialModel.deleteMany({ _id: { $in: extra } });
+    await TestimonialModel.updateMany(
+      { $or: [{ year: { $exists: false } }, { year: "" }, { year: { $lt: "2026" } }] },
+      { $set: { year: "2026" } },
+    );
   });
 }
 
@@ -192,7 +207,7 @@ export async function getInsightById(id: string) {
 }
 
 export async function listCaseStudies(options: { includeDrafts?: boolean } = {}): Promise<(CaseStudy & { id?: string; published?: boolean })[]> {
-  if (!(await tryConnectDb())) return staticCaseStudies;
+  if (!(await tryConnectDb())) return staticCaseStudies.map((item) => ({ ...item, year: publicYear(item.year) }));
   await seedCaseStudiesIfEmpty();
   const filter = options.includeDrafts ? {} : { published: true };
   const docs = await CaseStudyModel.find(filter).sort({ createdAt: -1 }).lean();
@@ -200,7 +215,10 @@ export async function listCaseStudies(options: { includeDrafts?: boolean } = {})
 }
 
 export async function getCaseStudyBySlug(slug: string) {
-  if (!(await tryConnectDb())) return staticCaseStudies.find((item) => item.slug === slug) ?? null;
+  if (!(await tryConnectDb())) {
+    const item = staticCaseStudies.find((entry) => entry.slug === slug);
+    return item ? { ...item, year: publicYear(item.year) } : null;
+  }
   await seedCaseStudiesIfEmpty();
   const doc = await CaseStudyModel.findOne({ slug, published: true }).lean();
   return doc ? asCaseStudy(doc as Record<string, unknown>) : null;
@@ -213,7 +231,7 @@ export async function getCaseStudyById(id: string) {
 }
 
 export async function listTestimonials(options: { includeDrafts?: boolean } = {}): Promise<(Testimonial & { id?: string; published?: boolean; sortOrder?: number })[]> {
-  if (!(await tryConnectDb())) return staticTestimonials;
+  if (!(await tryConnectDb())) return staticTestimonials.map((item) => ({ ...item, year: publicYear(item.year) }));
   await seedTestimonialsIfEmpty();
   const filter = options.includeDrafts ? {} : { published: true };
   const docs = await TestimonialModel.find(filter).sort({ sortOrder: 1, createdAt: 1 }).lean();

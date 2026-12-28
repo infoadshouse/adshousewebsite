@@ -3,6 +3,7 @@ import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { CtaBand } from "@/components/sections/CtaBand";
+import { trustProof } from "@/lib/data";
 import { locationHubFaqs, locations } from "@/lib/locations";
 import { breadcrumbSchema, faqSchema, itemListSchema, webPageSchema } from "@/lib/schema";
 import { createMetadata } from "@/lib/seo";
@@ -55,8 +56,8 @@ export default function LocationsPage() {
           <p>
             Ads House keeps one office on purpose. Strategy, media, design, and engineering sit in
             the same studio in Rohtak, Haryana. That is where briefs are read, campaigns are
-            planned, and Next.js sites are shipped. Brands across India hire the same team. Local
-            operators can sit with us in person.
+            planned, and Next.js sites are shipped. {trustProof.line} across India hire the same
+            team. Local operators can sit with us in person.
           </p>
           <p>
             Rohtak businesses compete in two markets at once. Local search still decides the

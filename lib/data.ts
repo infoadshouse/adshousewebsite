@@ -43,7 +43,16 @@ export type Testimonial = {
   quote: string;
   result: string;
   image: string;
+  year: string;
 };
+
+export const MIN_PUBLIC_YEAR = 2026;
+
+export function publicYear(value: unknown) {
+  const year = Number(String(value ?? "").trim());
+  if (!Number.isFinite(year) || year < MIN_PUBLIC_YEAR) return String(MIN_PUBLIC_YEAR);
+  return String(Math.trunc(year));
+}
 
 export type Insight = {
   slug: string;
@@ -57,8 +66,23 @@ export type Insight = {
   content: string[];
 };
 
+export const trustProof = {
+  value: 50,
+  suffix: "+",
+  display: "50+",
+  label: "Clients & Partners",
+  line: "50+ Clients & Partners",
+  trustLine: "50+ Clients & Partners Trust Us",
+} as const;
+
 export const stats = [
-  { value: 12, suffix: "+", label: "Brands Scaled", detail: "From Startups to Growing Companies", icon: "rocket" },
+  {
+    value: trustProof.value,
+    suffix: trustProof.suffix,
+    label: trustProof.label,
+    detail: "Brands that work with Ads House",
+    icon: "rocket",
+  },
   { value: 6.4, suffix: "x", label: "Avg. ROAS Delivered", detail: "Performance That Speaks", decimals: 1, icon: "chart" },
   { value: 8, suffix: "+", label: "Experts in House", detail: "Strategists, Creatives & Engineers", icon: "people" },
   { value: 1, prefix: "₹", suffix: "Cr+", label: "Revenue Influenced", detail: "Real Impact. Real Growth.", icon: "trophy" },
@@ -635,7 +659,7 @@ export const caseStudies: CaseStudy[] = [
     metric: "38%",
     metricLabel: "repeat order rate",
     image: unsplashWork.kitchen,
-    year: "2025",
+    year: "2026",
     services: ["Performance Marketing", "Creative & Content", "Brand Building"],
     stats: [
       { label: "Repeat rate", value: "38%" },
@@ -689,7 +713,7 @@ export const caseStudies: CaseStudy[] = [
     metric: "+72%",
     metricLabel: "counselling form fills",
     image: unsplashWork.coaching,
-    year: "2025",
+    year: "2026",
     services: ["Performance Marketing", "Web Development", "Creative & Content"],
     stats: [
       { label: "Form fills", value: "+72%" },
@@ -743,7 +767,7 @@ export const caseStudies: CaseStudy[] = [
     metric: "+54%",
     metricLabel: "monthly revenue",
     image: unsplashWork.skincare,
-    year: "2025",
+    year: "2026",
     services: ["Brand Building", "Performance Marketing", "Creative & Content"],
     stats: [
       { label: "Revenue", value: "+54%" },
@@ -797,7 +821,7 @@ export const caseStudies: CaseStudy[] = [
     metric: "3.8x",
     metricLabel: "blended Meta ROAS",
     image: unsplashWork.stationery,
-    year: "2025",
+    year: "2026",
     services: ["Performance Marketing", "Web Development", "Creative & Content"],
     stats: [
       { label: "Meta ROAS", value: "3.8x" },
@@ -851,7 +875,7 @@ export const caseStudies: CaseStudy[] = [
     metric: "9",
     metricLabel: "inbound briefs / quarter",
     image: unsplashWork.interior,
-    year: "2025",
+    year: "2026",
     services: ["Brand Building", "Web Development", "Marketing Strategy"],
     stats: [
       { label: "Inbound briefs", value: "9/qtr" },
@@ -905,7 +929,7 @@ export const caseStudies: CaseStudy[] = [
     metric: "+81%",
     metricLabel: "first-time checkout rate",
     image: unsplashWork.kidswear,
-    year: "2025",
+    year: "2026",
     services: ["Creative & Content", "Performance Marketing", "Web Development"],
     stats: [
       { label: "Checkout rate", value: "+81%" },
@@ -959,7 +983,7 @@ export const caseStudies: CaseStudy[] = [
     metric: "22",
     metricLabel: "new retail counters in 4 months",
     image: unsplashWork.drinks,
-    year: "2025",
+    year: "2026",
     services: ["Brand Building", "Performance Marketing", "Creative & Content"],
     stats: [
       { label: "New counters", value: "22" },
@@ -984,6 +1008,7 @@ export const testimonials: Testimonial[] = [
       "We were posting pretty pictures and hoping walk-ins would follow. Ads House rebuilt the Google Business profile, ran search ads on the collections that actually had stock, and the boutique started getting appointment bookings instead of random DMs.",
     result: "2.1x store appointments in 90 days",
     image: unsplashPortraits.kirti,
+    year: "2026",
   },
   {
     name: "Deepak Malik",
@@ -994,6 +1019,7 @@ export const testimonials: Testimonial[] = [
       "Patients used to find us through a neighbour. Now the clinic ranks for the treatments we want, the landing page answers fee questions, and the front desk gets WhatsApp enquiries we can actually convert.",
     result: "+64% new-patient enquiries",
     image: unsplashPortraits.deepak,
+    year: "2026",
   },
   {
     name: "Neha Bansal",
@@ -1004,6 +1030,7 @@ export const testimonials: Testimonial[] = [
       "D2C food is unforgiving on CAC. They killed the broad ads, rebuilt the offer around trial packs, and we finally saw repeat orders instead of one-time coupon hunters.",
     result: "38% repeat order rate",
     image: unsplashPortraits.neha,
+    year: "2026",
   },
   {
     name: "Arjun Yadav",
@@ -1014,6 +1041,7 @@ export const testimonials: Testimonial[] = [
       "Our site looked like a PDF. Ads House turned project pages into lead engines — location pages, walk-in campaigns, and a form that our sales team actually follows up. Site visits from ads are no longer a guess.",
     result: "41 qualified site visits / month",
     image: unsplashPortraits.arjun,
+    year: "2026",
   },
   {
     name: "Pooja Saini",
@@ -1024,6 +1052,7 @@ export const testimonials: Testimonial[] = [
       "Parents search in a panic before board exams. They wrote pages for each course, tightened Google Ads around exam dates, and our counsellor calendar filled without us buying every competitor keyword.",
     result: "+72% counselling form fills",
     image: unsplashPortraits.pooja,
+    year: "2026",
   },
   {
     name: "Imran Qureshi",
@@ -1034,6 +1063,7 @@ export const testimonials: Testimonial[] = [
       "Weekend covers were luck. Maps, menu photos, and a simple offer calendar did more than a food influencer blast. We still do creator posts — but only when the kitchen can take the load.",
     result: "+29% weekend covers",
     image: unsplashPortraits.imran,
+    year: "2026",
   },
 ];
 
@@ -1248,7 +1278,7 @@ export const faqs = [
   },
   {
     q: "Who do you work with?",
-    a: "Indian brands nationwide — D2C, services, startups, and founder-led companies. In-person briefings happen in Rohtak when useful; campaigns run across India.",
+    a: "50+ clients and partners nationwide — D2C, services, startups, and founder-led companies. In-person briefings happen in Rohtak when useful; campaigns run across India.",
   },
   {
     q: "What is the Influencer Marketplace?",

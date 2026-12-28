@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { BrandMark } from "@/components/BrandMark";
-import { services } from "@/lib/data";
+import { services, trustProof } from "@/lib/data";
 import { locations } from "@/lib/locations";
 import { navLinks, officeAddressLines, siteConfig } from "@/lib/site";
 
@@ -11,8 +11,10 @@ export function Footer() {
         <div>
           <BrandMark variant="light" />
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/80">
-            Ads House is a digital marketing and ads agency in India. SEO, Google Ads, branding,
-            websites, and an Influencer Marketplace — from our studio in Rohtak, Haryana.
+            Ads House is a digital marketing and ads agency in India, trusted by{" "}
+            {trustProof.line.toLowerCase()}.
+            SEO, Google Ads, branding, websites, and an Influencer Marketplace — from our studio in
+            Rohtak, Haryana.
           </p>
           <p className="mt-4 text-sm text-white">
             {officeAddressLines().join(", ")}
