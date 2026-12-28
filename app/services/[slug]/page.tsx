@@ -109,6 +109,15 @@ export default async function ServiceDetailPage({ params }: PageProps<"/services
                   <ButtonLink href="/services" variant="ghost">
                     All services
                   </ButtonLink>
+                  {service.slug === "web-development" || service.slug === "custom-software" ? (
+                    <ButtonLink href="/web-development" variant="ghost">
+                      Web development
+                    </ButtonLink>
+                  ) : (
+                    <ButtonLink href="/digital-marketing" variant="ghost">
+                      Digital marketing
+                    </ButtonLink>
+                  )}
                 </>
               )}
             </div>

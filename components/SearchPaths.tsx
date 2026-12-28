@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const nationalPaths = [
   { query: "Ads agency in India", href: "/", label: "Homepage" },
-  { query: "Digital marketing agency in India", href: "/", label: "Homepage" },
+  { query: "Digital marketing agency in India", href: "/digital-marketing", label: "Digital marketing" },
   { query: "SEO agency in India", href: "/services/seo", label: "SEO" },
   { query: "Google Ads agency in India", href: "/services/performance-marketing", label: "Performance" },
   { query: "Meta Ads agency in India", href: "/services/performance-marketing", label: "Performance" },

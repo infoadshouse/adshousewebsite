@@ -9,6 +9,7 @@ import { Hero } from "@/components/sections/Hero";
 import { InsightsTeaser } from "@/components/sections/InsightsTeaser";
 import { LocationsTeaser } from "@/components/sections/LocationsTeaser";
 import { Methodology } from "@/components/sections/Methodology";
+import { PracticeHub } from "@/components/sections/PracticeHub";
 import { Results } from "@/components/sections/Results";
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
 import { Testimonials } from "@/components/sections/Testimonials";
@@ -58,6 +59,7 @@ export default function HomePage() {
       />
       <Hero />
       <TrustBar />
+      <PracticeHub />
       <section className="mx-auto max-w-7xl px-5 pb-4 md:px-8">
         <p className="max-w-3xl text-base leading-relaxed text-muted md:text-lg">
           <span className="font-semibold text-sky-dark">Who we serve.</span> Indian brands

@@ -15,7 +15,7 @@ export function PageHero({
   imageAlt?: string;
 }) {
   return (
-    <section className="relative overflow-hidden pt-24 md:pt-40">
+    <section className="relative overflow-hidden pt-28 md:pt-36">
       <div className="hero-blob -left-16 top-10 h-64 w-64 bg-sky/20" />
       <div className="hero-blob right-0 top-24 h-72 w-72 bg-sky/10" />
       <div className="relative mx-auto max-w-7xl px-5 pb-12 md:px-8 md:pb-16">
@@ -38,7 +38,7 @@ export function PageHero({
 
 export function Breadcrumbs({ items }: { items: { name: string; href: string }[] }) {
   return (
-    <nav aria-label="Breadcrumb" className="mx-auto max-w-7xl px-5 pt-24 md:px-8 md:pt-40">
+    <nav aria-label="Breadcrumb" className="mx-auto max-w-7xl px-5 pt-28 md:px-8 md:pt-36">
       <ol className="flex flex-wrap gap-2 text-xs uppercase tracking-[0.16em] text-muted">
         {items.map((item, index) => (
           <li key={item.href} className="flex items-center gap-2">

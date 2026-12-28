@@ -30,6 +30,26 @@ export function Footer() {
               </li>
             ))}
             <li>
+              <Link href="/services" className="text-sm text-white/80 hover:text-white">
+                Services
+              </Link>
+            </li>
+            <li>
+              <Link href="/about" className="text-sm text-white/80 hover:text-white">
+                About
+              </Link>
+            </li>
+            <li>
+              <Link href="/locations" className="text-sm text-white/80 hover:text-white">
+                Office
+              </Link>
+            </li>
+            <li>
+              <Link href="/insights" className="text-sm text-white/80 hover:text-white">
+                Insights
+              </Link>
+            </li>
+            <li>
               <Link href="/testimonials" className="text-sm text-white/80 hover:text-white">
                 Testimonials
               </Link>

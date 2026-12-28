@@ -53,6 +53,8 @@ const nextConfig: NextConfig = {
       { source: "/work/lumora-skincare", destination: "/work/niva-botanics", permanent: true },
       { source: "/work/bitekart-food", destination: "/work/oven-and-oak", permanent: true },
       { source: "/work/learnly-edtech", destination: "/work/brightpath-coaching", permanent: true },
+      { source: "/marketing", destination: "/digital-marketing", permanent: true },
+      { source: "/web", destination: "/web-development", permanent: true },
     ];
   },
   async headers() {

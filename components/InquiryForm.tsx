@@ -59,6 +59,7 @@ export function InquiryForm({ compact = false }: { compact?: boolean }) {
               {service.title}
             </option>
           ))}
+          <option value="AI Agents">AI Agents</option>
           <option value="Not sure yet">Not sure yet — need a growth plan</option>
         </select>
       </label>

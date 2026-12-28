@@ -100,13 +100,77 @@ export function officeAddressLines() {
   ];
 }
 
-export const navLinks = [
+export type NavChild = {
+  href: string;
+  label: string;
+};
+
+export type NavLink = {
+  href: string;
+  label: string;
+  children?: readonly NavChild[];
+};
+
+export const navLinks: readonly NavLink[] = [
   { href: "/", label: "Home" },
-  { href: "/services", label: "Services" },
+  {
+    href: "/digital-marketing",
+    label: "Digital Marketing",
+    children: [
+      { href: "/digital-marketing", label: "Overview" },
+      { href: "/services/seo", label: "SEO" },
+      { href: "/services/performance-marketing", label: "Performance Marketing" },
+      { href: "/services/marketing-strategy", label: "Marketing Strategy" },
+      { href: "/services/brand-building", label: "Brand Building" },
+      { href: "/services/creative-content", label: "Creative & Content" },
+    ],
+  },
+  {
+    href: "/marketplace",
+    label: "Marketplace",
+    children: [
+      { href: "/marketplace", label: "Overview" },
+      { href: "/marketplace/creators", label: "Find creators" },
+      { href: "/marketplace/campaigns", label: "Campaigns" },
+      { href: "/marketplace/agencies/ads-house", label: "Ads House agency" },
+      { href: "/services/influencer-marketplace", label: "Influencer Marketplace" },
+      { href: "/marketplace/register", label: "Join the marketplace" },
+      { href: "/marketplace/login", label: "Sign in" },
+    ],
+  },
+  {
+    href: "/web-development",
+    label: "Web Development",
+    children: [
+      { href: "/web-development", label: "Overview" },
+      { href: "/services/web-development", label: "Website Development" },
+      { href: "/services/custom-software", label: "Custom Software" },
+    ],
+  },
+  { href: "/ai-agents", label: "AI Agents" },
   { href: "/work", label: "Work" },
-  { href: "/marketplace", label: "Marketplace" },
-  { href: "/locations", label: "Office" },
-  { href: "/about", label: "About" },
-  { href: "/insights", label: "Insights" },
   { href: "/contact", label: "Contact" },
-] as const;
+];
+
+export function navLinkIsActive(pathname: string, href: string) {
+  if (href === "/") return pathname === "/";
+  if (href === "/marketplace") {
+    return pathname.startsWith("/marketplace") || pathname === "/services/influencer-marketplace";
+  }
+  if (href === "/digital-marketing") {
+    return (
+      pathname === "/digital-marketing" ||
+      ["/services/seo", "/services/performance-marketing", "/services/marketing-strategy", "/services/brand-building", "/services/creative-content"].includes(
+        pathname,
+      )
+    );
+  }
+  if (href === "/web-development") {
+    return (
+      pathname === "/web-development" ||
+      pathname === "/services/web-development" ||
+      pathname === "/services/custom-software"
+    );
+  }
+  return pathname === href || pathname.startsWith(`${href}/`);
+}

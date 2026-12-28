@@ -1,4 +1,5 @@
 import { Breadcrumbs } from "@/components/PageHero";
+import { PracticeNav } from "@/components/PracticeNav";
 import { ButtonLink, SectionEyebrow } from "@/components/ui";
 import { createMetadata } from "@/lib/seo";
 
@@ -19,6 +20,7 @@ export default function MarketplacePage() {
           { name: "Marketplace", href: "/marketplace" },
         ]}
       />
+      <PracticeNav />
       <section className="relative overflow-hidden pb-16">
         <div className="hero-blob -left-16 top-10 h-64 w-64 bg-sky/15" />
         <div className="hero-blob right-0 top-24 h-72 w-72 bg-purple/10" />

@@ -2,6 +2,7 @@ import { SearchPaths } from "@/components/SearchPaths";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
+import { PracticeNav } from "@/components/PracticeNav";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { Methodology } from "@/components/sections/Methodology";
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
@@ -64,6 +65,7 @@ export default function ServicesPage() {
         title="Digital marketing services in India"
         description="SEO, Google Ads, Meta ads, brand, web, software, and the Influencer Marketplace — assembled around the number you need to move, not a menu of packages."
       />
+      <PracticeNav />
 
       <SearchPaths />
 
