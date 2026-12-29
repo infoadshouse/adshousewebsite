@@ -149,6 +149,7 @@ export const navLinks: readonly NavLink[] = [
   },
   { href: "/ai-agents", label: "AI Agents" },
   { href: "/work", label: "Work" },
+  { href: "/insights", label: "Blogs" },
   { href: "/contact", label: "Contact" },
 ];
 

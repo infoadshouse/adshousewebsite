@@ -25,7 +25,10 @@ const searchIndex = [
   { href: "/locations", label: "Office", group: "Pages" },
   { href: "/insights", label: "Insights", group: "Pages" },
   { href: "/testimonials", label: "Testimonials", group: "Pages" },
-].filter((item, index, list) => list.findIndex((entry) => entry.href === item.href) === index);
+].filter(
+  (item, index, list) =>
+    list.findIndex((entry) => entry.href === item.href && entry.label === item.label) === index,
+);
 
 export function Header() {
   const pathname = usePathname();
@@ -151,7 +154,7 @@ export function Header() {
 
           <nav
             ref={navRef}
-            className="relative hidden shrink-0 items-center gap-0 min-[769px]:flex xl:gap-1 2xl:gap-1.5"
+            className="relative hidden shrink-0 items-center gap-0 min-[769px]:flex 2xl:gap-1.5"
             aria-label="Primary"
             onMouseLeave={() => setHoveredHref(null)}
             onBlur={(event) => {
@@ -186,7 +189,7 @@ export function Header() {
                       data-nav-active={active ? "true" : undefined}
                       onMouseEnter={() => setHoveredHref(link.href)}
                       onFocus={() => setHoveredHref(link.href)}
-                      className={`relative z-10 inline-flex items-center gap-0.5 rounded-full px-1 py-1.5 text-[10px] font-bold uppercase tracking-[0.04em] transition-colors duration-300 lg:px-1 lg:py-2 lg:text-[12px] lg:tracking-[0.06em] xl:gap-1 xl:px-2.5 xl:text-[12px] xl:tracking-[0.1em] 2xl:px-3.5 2xl:py-2.5 2xl:text-[13px] 2xl:tracking-[0.12em] ${
+                      className={`relative z-10 inline-flex items-center gap-0.5 rounded-full px-0.5 py-1.5 text-[10px] font-bold uppercase tracking-[0.02em] transition-colors duration-300 lg:px-1 lg:py-2 lg:text-[11px] lg:tracking-[0.03em] xl:gap-1 xl:px-1.5 xl:text-[12px] xl:tracking-[0.06em] 2xl:px-3.5 2xl:py-2.5 2xl:text-[13px] 2xl:tracking-[0.12em] ${
                         active || hoveredHref === link.href
                           ? "text-[#f8edd2]"
                           : "text-[#e8d5a3] hover:text-[#f8edd2]"
@@ -223,7 +226,7 @@ export function Header() {
                   data-nav-active={active ? "true" : undefined}
                   onMouseEnter={() => setHoveredHref(link.href)}
                   onFocus={() => setHoveredHref(link.href)}
-                  className={`relative z-10 rounded-full px-1 py-1.5 text-[10px] font-bold uppercase tracking-[0.04em] transition-colors duration-300 lg:px-1 lg:py-2 lg:text-[12px] lg:tracking-[0.06em] xl:px-2.5 xl:text-[12px] xl:tracking-[0.1em] 2xl:px-3.5 2xl:py-2.5 2xl:text-[13px] 2xl:tracking-[0.12em] ${
+                  className={`relative z-10 rounded-full px-0.5 py-1.5 text-[10px] font-bold uppercase tracking-[0.02em] transition-colors duration-300 lg:px-1 lg:py-2 lg:text-[11px] lg:tracking-[0.03em] xl:px-1.5 xl:text-[12px] xl:tracking-[0.06em] 2xl:px-3.5 2xl:py-2.5 2xl:text-[13px] 2xl:tracking-[0.12em] ${
                     active || hoveredHref === link.href
                       ? "text-[#f8edd2]"
                       : "text-[#e8d5a3] hover:text-[#f8edd2]"
@@ -441,7 +444,7 @@ function SocialIconScroller({ compact = false }: { compact?: boolean }) {
       aria-label="Social media icons"
       className={`flex shrink-0 snap-x snap-mandatory items-center overflow-x-auto overflow-y-hidden scroll-smooth [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${
         compact
-          ? "w-[5.5rem] gap-0.5 xl:w-[7.5rem] xl:gap-1.5 2xl:w-[8.5rem] 2xl:gap-2"
+          ? "w-[4.75rem] gap-0.5 xl:w-[7.5rem] xl:gap-1.5 2xl:w-[8.5rem] 2xl:gap-2"
           : "w-[8rem] gap-2"
       }`}
     >

@@ -55,6 +55,10 @@ const nextConfig: NextConfig = {
       { source: "/work/learnly-edtech", destination: "/work/brightpath-coaching", permanent: true },
       { source: "/marketing", destination: "/digital-marketing", permanent: true },
       { source: "/web", destination: "/web-development", permanent: true },
+      { source: "/blog", destination: "/insights", permanent: true },
+      { source: "/blogs", destination: "/insights", permanent: true },
+      { source: "/blog/:slug", destination: "/insights/:slug", permanent: true },
+      { source: "/blogs/:slug", destination: "/insights/:slug", permanent: true },
     ];
   },
   async headers() {
