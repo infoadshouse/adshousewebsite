@@ -84,6 +84,16 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang={siteConfig.language} className={`${sans.variable} ${display.variable} ${sans.className} h-full antialiased`}>
+      <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJ77CCGX" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());`,
+          }}
+        />
+      </head>
       <body className="site min-h-full flex flex-col bg-bg text-[var(--text)]">
         <JsonLd data={websiteSchema()} />
         <a
