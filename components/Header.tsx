@@ -239,7 +239,12 @@ export function Header() {
           </nav>
 
           <div className="hidden shrink-0 items-center gap-0.5 min-[769px]:flex xl:gap-1.5 2xl:gap-2">
-            <SocialIconScroller compact />
+            <IconCircle href={siteConfig.social.instagram} label="Instagram" external compact>
+              <InstagramIcon />
+            </IconCircle>
+            <IconCircle href={siteConfig.phoneHref} label={`Call ${siteConfig.phone}`} compact>
+              <PhoneIcon />
+            </IconCircle>
             <HeaderAuth compact />
             <button
               type="button"
@@ -327,26 +332,11 @@ export function Header() {
             })}
           </nav>
           <div className="mt-8 flex flex-wrap gap-2">
-            <IconCircle href={siteConfig.phoneHref} label={`Call ${siteConfig.phone}`}>
-              <PhoneIcon />
-            </IconCircle>
-            <IconCircle href={`mailto:${siteConfig.email}`} label={`Email ${siteConfig.email}`}>
-              <MailIcon />
-            </IconCircle>
             <IconCircle href={siteConfig.social.instagram} label="Instagram" external magnify>
               <InstagramIcon />
             </IconCircle>
-            <IconCircle href={siteConfig.social.linkedin} label="LinkedIn" external magnify>
-              <LinkedInIcon />
-            </IconCircle>
-            <IconCircle href={siteConfig.social.x} label="X" external magnify>
-              <XIcon />
-            </IconCircle>
-            <IconCircle href={siteConfig.social.threads} label="Threads" external magnify>
-              <ThreadsIcon />
-            </IconCircle>
-            <IconCircle href={siteConfig.social.youtube} label="YouTube" external magnify>
-              <YouTubeIcon />
+            <IconCircle href={siteConfig.phoneHref} label={`Call ${siteConfig.phone}`}>
+              <PhoneIcon />
             </IconCircle>
           </div>
           <Link
@@ -419,74 +409,6 @@ export function Header() {
   );
 }
 
-function SocialIconScroller({ compact = false }: { compact?: boolean }) {
-  const scrollerRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const node = scrollerRef.current;
-    if (!node) return;
-
-    const onWheel = (event: WheelEvent) => {
-      if (node.scrollWidth <= node.clientWidth) return;
-      if (Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
-      event.preventDefault();
-      node.scrollLeft += event.deltaY;
-    };
-
-    node.addEventListener("wheel", onWheel, { passive: false });
-    return () => node.removeEventListener("wheel", onWheel);
-  }, []);
-
-  return (
-    <div
-      ref={scrollerRef}
-      role="list"
-      aria-label="Social media icons"
-      className={`flex shrink-0 snap-x snap-mandatory items-center overflow-x-auto overflow-y-hidden scroll-smooth [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${
-        compact
-          ? "w-[4.75rem] gap-0.5 xl:w-[7.5rem] xl:gap-1.5 2xl:w-[8.5rem] 2xl:gap-2"
-          : "w-[8rem] gap-2"
-      }`}
-    >
-      <span role="listitem" className="snap-start">
-        <IconCircle href={siteConfig.social.instagram} label="Instagram" external compact={compact}>
-          <InstagramIcon />
-        </IconCircle>
-      </span>
-      <span role="listitem" className="snap-start">
-        <IconCircle href={siteConfig.social.linkedin} label="LinkedIn" external compact={compact}>
-          <LinkedInIcon />
-        </IconCircle>
-      </span>
-      <span role="listitem" className="snap-start">
-        <IconCircle href={siteConfig.social.youtube} label="YouTube" external compact={compact}>
-          <YouTubeIcon />
-        </IconCircle>
-      </span>
-      <span role="listitem" className="snap-start">
-        <IconCircle href={siteConfig.social.x} label="X" external compact={compact}>
-          <XIcon />
-        </IconCircle>
-      </span>
-      <span role="listitem" className="snap-start">
-        <IconCircle href={siteConfig.social.threads} label="Threads" external compact={compact}>
-          <ThreadsIcon />
-        </IconCircle>
-      </span>
-      <span role="listitem" className="snap-start">
-        <IconCircle href={siteConfig.phoneHref} label={`Call ${siteConfig.phone}`} compact={compact}>
-          <PhoneIcon />
-        </IconCircle>
-      </span>
-      <span role="listitem" className="snap-start">
-        <IconCircle href={`mailto:${siteConfig.email}`} label={`Email ${siteConfig.email}`} compact={compact}>
-          <MailIcon />
-        </IconCircle>
-      </span>
-    </div>
-  );
-}
-
 function IconCircle({
   href,
   label,
@@ -550,15 +472,6 @@ function PhoneIcon() {
   );
 }
 
-function MailIcon() {
-  return (
-    <svg className="h-3.5 w-3.5" viewBox="0 0 16 16" fill="none" aria-hidden>
-      <rect x="2" y="3.5" width="12" height="9" rx="1.4" stroke="currentColor" strokeWidth="1.2" />
-      <path d="M3 4.5 8 8.4 13 4.5" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
-    </svg>
-  );
-}
-
 function InstagramIcon() {
   const gradientId = useId();
   return (
@@ -575,46 +488,6 @@ function InstagramIcon() {
       <rect x="2" y="2" width="20" height="20" rx="6" fill={`url(#${gradientId})`} />
       <circle cx="12" cy="12" r="4.4" fill="none" stroke="#fff" strokeWidth="1.7" />
       <circle cx="17.4" cy="6.6" r="1.15" fill="#fff" />
-    </svg>
-  );
-}
-
-function LinkedInIcon() {
-  return (
-    <svg className="h-[18px] w-[18px]" viewBox="0 0 24 24" aria-hidden>
-      <rect width="24" height="24" rx="4" fill="#0A66C2" />
-      <path
-        fill="#fff"
-        d="M7.1 9.3H4.8V19h2.3V9.3ZM6 4.8a1.35 1.35 0 1 0 0 2.7 1.35 1.35 0 0 0 0-2.7ZM19.2 19h-2.3v-5.1c0-1.5-.6-2.2-1.7-2.2-1.2 0-1.9.8-1.9 2.2V19H11V9.3h2.2v1.3c.5-.9 1.5-1.6 2.9-1.6 2.1 0 3.1 1.3 3.1 3.8V19Z"
-      />
-    </svg>
-  );
-}
-
-function XIcon() {
-  return (
-    <svg className="h-4 w-4" viewBox="0 0 24 24" fill="#fff" aria-hidden>
-      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z" />
-    </svg>
-  );
-}
-
-function ThreadsIcon() {
-  return (
-    <svg className="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="#fff" aria-hidden>
-      <path d="M16.3 11.3c-.1-2.4-1.5-3.9-3.9-3.9-2.8 0-4.4 2-4.4 5.4s1.6 5.4 4.4 5.4c2 0 3.2-.9 3.8-2.3.2.8.3 1.6.3 2.3 0 3.6-2 5.4-5.1 5.4-1.5 0-2.8-.4-3.8-1.1l-.7 1.6c1.2.8 2.8 1.3 4.5 1.3 3.9 0 6.6-2.3 6.6-6.9v-2.3c1 .6 1.7 1.6 2.1 2.8l1.7-.6c-.6-1.6-1.6-3-3-3.7.1-.6.1-1.3 0-1.9h-1.7c.1.4.1.9.1 1.3 0 .4 0 .8-.1 1.1h-.8Zm-3.9 6.4c-1.9 0-3-1.5-3-3.9s1.1-3.9 3-3.9c1.8 0 2.7 1.1 2.9 2.6-.8.3-1.4 1-1.4 1.8 0 .8.6 1.6 1.5 1.8-.4 1-1.3 1.6-3 1.6Z" />
-    </svg>
-  );
-}
-
-function YouTubeIcon() {
-  return (
-    <svg className="h-[18px] w-[18px]" viewBox="0 0 24 24" aria-hidden>
-      <path
-        fill="#FF0000"
-        d="M23.5 7.2a3 3 0 0 0-2.1-2.1C19.5 4.6 12 4.6 12 4.6s-7.5 0-9.4.5A3 3 0 0 0 .5 7.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-4.8Z"
-      />
-      <path fill="#fff" d="M9.75 15.02V8.98L15.5 12l-5.75 3.02Z" />
     </svg>
   );
 }
