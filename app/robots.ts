@@ -73,7 +73,5 @@ export default function robots(): MetadataRoute.Robots {
       },
     ],
     sitemap: `${siteConfig.url}/sitemap.xml`,
-    // Host is a hostname only (no protocol or trailing slash).
-    host: new URL(siteConfig.url).host,
   };
 }
