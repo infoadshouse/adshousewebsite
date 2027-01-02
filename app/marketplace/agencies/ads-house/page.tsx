@@ -9,10 +9,11 @@ import { AgencyProfile } from "@/models/AgencyProfile";
 export const dynamic = "force-dynamic";
 
 export const metadata = createMetadata({
-  title: "Run influencer campaigns on Ads House Marketplace",
+  title: "Ads House Agency | Influencer Campaigns in Rohtak",
   description:
-    "Ads House manages influencer campaigns for businesses that don't want to brief, shortlist, and coordinate creators themselves.",
+    "Ads House runs influencer campaigns for businesses in Rohtak, Gurugram, Hisar, Haryana, and Delhi NCR that want the ads agency to brief and manage creators.",
   path: "/marketplace/agencies/ads-house",
+  keywords: ["Ads House agency", "influencer campaigns Rohtak", "ads agency Rohtak"],
 });
 
 export default async function AdsHouseAgencyPage() {

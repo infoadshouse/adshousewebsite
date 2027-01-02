@@ -10,12 +10,12 @@ import { createMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "Rohtak Office | Ads House Studio",
+  title: "Ads Agency in Rohtak | Ads House Studio, Haryana",
   description:
-    "Visit Ads House in Rohtak, Haryana — our only office. SEO, Google Ads, branding, and websites from this studio.",
+    "Visit Ads House in Rohtak, Haryana — our only office. Ads agency and performance marketing for Rohtak, Gurugram, Hisar, Delhi NCR, and the rest of Haryana.",
   path: "/locations",
   image: "/images/about-team.jpg",
-  keywords: ["Ads House Rohtak office", "digital marketing agency Rohtak"],
+  keywords: ["Ads House Rohtak office", "ads agency Rohtak", "marketing agency Haryana", "ads agency NCR"],
 });
 
 export default function LocationsPage() {

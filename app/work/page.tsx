@@ -13,12 +13,12 @@ import { siteConfig } from "@/lib/site";
 export const dynamic = "force-dynamic";
 
 export const metadata = createMetadata({
-  title: "Digital Marketing Case Studies near Delhi NCR",
+  title: "Ads Agency Case Studies | Rohtak, NCR & Haryana",
   description:
-    "Ads House work for local brands around Delhi NCR — Rohtak, Gurugram, Noida, Faridabad, Ghaziabad, and nearby towns. Leads, visits, ROAS, and repeat orders.",
+    "Ads House work for brands in Rohtak, Gurugram, Hisar, Delhi NCR, and Haryana. Performance marketing results: leads, visits, ROAS, and repeat orders.",
   path: "/work",
   image: unsplashWork.fashion,
-  keywords: ["digital marketing case studies NCR", "ads agency Rohtak work"],
+  keywords: ["ads agency case studies", "performance marketing NCR", "ads agency Rohtak work", "marketing agency Haryana"],
 });
 
 export default async function WorkPage() {

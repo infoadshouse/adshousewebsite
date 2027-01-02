@@ -24,7 +24,15 @@ export async function generateMetadata({ params }: PageProps<"/services/[slug]">
     description: service.seoDescription,
     path: `/services/${service.slug}`,
     image: service.image,
-    keywords: [service.title, `${service.title} India`, "digital marketing agency India"],
+    keywords: [
+      service.title,
+      `${service.title} Rohtak`,
+      `${service.title} Haryana`,
+      `${service.title} NCR`,
+      "ads agency Rohtak",
+      "marketing agency",
+      "performance marketing",
+    ],
   });
 }
 

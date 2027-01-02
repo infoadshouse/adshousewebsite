@@ -19,26 +19,29 @@ import { SectionEyebrow } from "@/components/ui";
 import { faqs, trustProof } from "@/lib/data";
 import { businessEntities, faqSchema, webPageSchema } from "@/lib/schema";
 import { createMetadata } from "@/lib/seo";
-import { defaultTitle } from "@/lib/site";
+import { defaultTitle, siteConfig } from "@/lib/site";
 import Link from "next/link";
 
 export const dynamic = "force-dynamic";
 
 export const metadata = createMetadata({
   title: defaultTitle,
-  description:
-    "Ads House is a digital marketing and ads agency in India. SEO, Google Ads, Meta ads, branding, websites, and an influencer marketplace — from our studio in Rohtak.",
+  description: siteConfig.description,
   path: "/",
   image: "/images/hero-visual.jpg",
   absolute: true,
   keywords: [
     "Ads House",
-    "ads agency in India",
-    "digital marketing agency in India",
-    "SEO agency in India",
-    "Google Ads agency in India",
-    "ads agency in Rohtak",
-    "digital marketing agency in Rohtak",
+    "ads agency",
+    "ad agency",
+    "ad house",
+    "ads agency Rohtak",
+    "performance marketing",
+    "marketing agency",
+    "ads agency Haryana",
+    "ads agency NCR",
+    "ads agency Gurugram",
+    "ads agency Hisar",
   ],
 });
 
@@ -50,8 +53,7 @@ export default function HomePage() {
           ...businessEntities(),
           webPageSchema({
             name: defaultTitle,
-            description:
-              "Ads House is a digital marketing and ads agency in India — SEO, Google Ads, branding, websites, and an Influencer Marketplace. Studio in Rohtak, Haryana.",
+            description: siteConfig.description,
             path: "/",
           }),
           faqSchema(faqs),

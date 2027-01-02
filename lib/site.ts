@@ -3,7 +3,7 @@ export const siteConfig = {
   legalName: "Ads House",
   tagline: "Growth. By Design.",
   description:
-    "Ads House is a digital marketing and ads agency in India. SEO, Google Ads, Meta ads, branding, websites, software, and an Influencer Marketplace — from our studio in Rohtak, Haryana.",
+    "Ads House is an ads agency and marketing agency in Rohtak, Haryana. Performance marketing for Rohtak, Gurugram, Hisar, Delhi NCR, and brands across Haryana.",
   url: "https://www.adshouse.in",
   domain: "adshouse.in",
   locale: "en_IN",
@@ -14,7 +14,7 @@ export const siteConfig = {
   whatsapp: "https://wa.me/918708892875",
   foundingYear: 2026,
   contentUpdated: "2027-01-02",
-  alternateNames: ["Adshouse", "adshouse.in"],
+  alternateNames: ["Adshouse", "Ad House", "Ads Agency Rohtak", "adshouse.in"],
   address: {
     street: "",
     locality: "Rohtak",
@@ -41,22 +41,37 @@ export const siteConfig = {
     youtube: "https://www.youtube.com/@adshouse",
   },
   twitterHandle: "@adshouserohtak",
-  cities: ["Rohtak"],
+  cities: ["Rohtak", "Gurugram", "Hisar", "Delhi NCR", "Haryana"],
   keywords: [
     "Ads House",
-    "ads agency in India",
-    "digital marketing agency in India",
-    "SEO agency in India",
-    "Google Ads agency in India",
-    "Meta Ads agency in India",
-    "ads agency in Rohtak",
-    "digital marketing agency in Rohtak",
-    "SEO agency in Rohtak",
-    "Google Ads agency in Rohtak",
+    "ads house",
+    "ad house",
+    "ads agency",
+    "ad agency",
+    "ads agency Rohtak",
+    "ad agency Rohtak",
+    "marketing agency",
+    "marketing agency Rohtak",
+    "marketing agency Haryana",
+    "marketing agency NCR",
+    "performance marketing",
+    "performance marketing agency",
+    "performance marketing Rohtak",
+    "performance marketing Haryana",
+    "performance marketing NCR",
+    "ads agency Haryana",
+    "ads agency Gurugram",
+    "ads agency Hisar",
+    "ads agency NCR",
+    "ads agency Delhi NCR",
+    "ad agency Haryana",
+    "ad agency Gurugram",
+    "ad agency Hisar",
+    "Ads House Rohtak",
   ],
 } as const;
 
-export const defaultTitle = "Ads House | Ads Agency in India | Digital Marketing";
+export const defaultTitle = "Ads House | Ads Agency in Rohtak | Performance Marketing";
 
 /**
  * Absolute URL for canonicals, schema, and the XML sitemap.

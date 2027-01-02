@@ -10,12 +10,12 @@ import { createMetadata } from "@/lib/seo";
 export const dynamic = "force-dynamic";
 
 export const metadata = createMetadata({
-  title: "Client Testimonials near Delhi NCR",
+  title: "Ads House Reviews | Ads Agency in Rohtak & NCR",
   description:
-    "Ads House client stories from Rohtak, Gurugram, Noida, Faridabad, Ghaziabad, Sonipat, and other towns around Delhi NCR.",
+    "Client stories for Ads House, an ads agency in Rohtak. Reviews from Rohtak, Gurugram, Hisar, Delhi NCR, and other towns across Haryana.",
   path: "/testimonials",
   image: "/images/about-team.jpg",
-  keywords: ["Ads House testimonials", "digital marketing reviews NCR", "ads agency Rohtak reviews"],
+  keywords: ["Ads House testimonials", "ads agency Rohtak reviews", "marketing agency NCR reviews"],
 });
 
 export default async function TestimonialsPage() {

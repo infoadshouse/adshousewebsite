@@ -35,7 +35,7 @@ export function createMetadata({
   return {
     title: useAbsolute ? { absolute: title } : title,
     description,
-    ...(keywords?.length ? { keywords } : {}),
+    keywords: [...new Set([...(keywords ?? []), ...siteConfig.keywords])],
     alternates: {
       canonical: url,
       languages: {

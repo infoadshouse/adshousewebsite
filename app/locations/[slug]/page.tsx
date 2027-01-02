@@ -28,10 +28,13 @@ export async function generateMetadata({ params }: LocationParams) {
     image: "/images/about-team.jpg",
     keywords: [
       `ads agency in ${location.name}`,
-      `digital marketing agency in ${location.name}`,
-      `SEO agency in ${location.name}`,
-      `Google Ads agency in ${location.name}`,
-      `Meta Ads agency in ${location.name}`,
+      `ad agency in ${location.name}`,
+      `ads agency ${location.name}`,
+      `marketing agency in ${location.name}`,
+      `performance marketing ${location.name}`,
+      `Ads House ${location.name}`,
+      "ads agency Haryana",
+      "ads agency NCR",
     ],
   });
 }

@@ -82,17 +82,17 @@ const faqs = [
 ];
 
 export const metadata = createMetadata({
-  title: "Custom AI Agents for Marketing and Sales in India",
+  title: "AI Agents for Marketing | Ads House Rohtak",
   description:
-    "Ads House builds custom AI agents for your team's work, plus lead qualification, WhatsApp follow-up, campaign ops, support, and reporting. Studio in Rohtak.",
+    "Ads House builds custom AI agents for marketing and sales: lead qualification, WhatsApp follow-up, campaign ops, and reporting. Studio in Rohtak, Haryana.",
   path: "/ai-agents",
   image: "/images/service-ai-agents.jpg",
   keywords: [
-    "AI agents India",
+    "AI agents Rohtak",
     "custom AI agents",
     "AI marketing agents",
     "WhatsApp AI agent",
-    "lead qualification AI",
+    "ads agency Rohtak",
   ],
 });
 

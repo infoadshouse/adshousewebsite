@@ -46,9 +46,9 @@ export const locations: LocationPage[] = [
     state: "Haryana",
     region: "Rohtak, Haryana",
     isHq: true,
-    seoTitle: "Ads Agency in Rohtak | SEO, Google Ads, Digital Marketing",
+    seoTitle: "Ads Agency in Rohtak | Ads House Performance Marketing",
     seoDescription:
-      "Ads House is a digital marketing and ads agency in Rohtak, Haryana: SEO, Google Ads, Meta ads, branding, and websites. Our only office — local firms and pan-India brands.",
+      "Ads House is an ads agency in Rohtak, Haryana: performance marketing, SEO, Google Ads, and Meta ads. Serving Rohtak, Gurugram, Hisar, Delhi NCR, and Haryana.",
     h1: "Ads agency in Rohtak — our only office",
     intro:
       "Ads House is headquartered in Rohtak. If you want to sit with the team that will run SEO, Google Ads, Meta ads, brand, and the website, this is the studio. Work ships from here for companies in Rohtak, across Haryana, and the rest of India.",

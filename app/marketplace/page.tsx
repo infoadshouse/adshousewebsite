@@ -10,12 +10,12 @@ import { createMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Creator Marketplace | Local influencers in Rohtak",
+  title: "Creator Marketplace | Ads House Rohtak, Haryana",
   description:
-    "Find the right influencer for the right business, in the right location. Ads House Marketplace connects creators, businesses, and agencies across India — starting in Rohtak.",
+    "Find local influencers with Ads House Marketplace. Creators, businesses, and agencies in Rohtak, Gurugram, Hisar, Haryana, and Delhi NCR.",
   path: "/marketplace",
   image: "/images/service-marketplace.jpg",
-  keywords: ["influencer marketplace India", "local influencers Rohtak"],
+  keywords: ["influencer marketplace Rohtak", "local influencers Haryana", "ads agency Rohtak"],
 });
 
 const faqs = [

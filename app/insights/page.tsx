@@ -11,12 +11,12 @@ import { siteConfig } from "@/lib/site";
 export const dynamic = "force-dynamic";
 
 export const metadata = createMetadata({
-  title: "Digital Marketing Insights for Indian Brands",
+  title: "Ads Agency Insights | Performance Marketing Rohtak",
   description:
-    "Playbooks from Ads House: hiring a digital marketing agency in India, SEO vs Google Ads, social media marketing, and how to hire in Rohtak.",
+    "Playbooks from Ads House: hiring an ads agency in Rohtak, performance marketing, SEO vs Google Ads, and marketing for Haryana and Delhi NCR.",
   path: "/insights",
   image: "/images/insight-seo.jpg",
-  keywords: ["digital marketing blog India", "SEO India", "D2C marketing insights"],
+  keywords: ["ads agency insights", "performance marketing", "marketing agency Rohtak", "SEO Haryana"],
 });
 
 export default async function InsightsPage() {

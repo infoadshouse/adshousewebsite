@@ -14,12 +14,18 @@ import { siteConfig } from "@/lib/site";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Digital Marketing Services in India | SEO, Ads, Brand, Web",
+  title: "Marketing Agency Services | Ads House Rohtak, Haryana",
   description:
-    "Ads House digital marketing services in India: SEO, Google Ads, Meta ads, brand building, websites, custom software, creative, and an influencer marketplace. Studio in Rohtak.",
+    "Ads House marketing agency services: performance marketing, SEO, Google Ads, Meta ads, brand, and websites. Studio in Rohtak for Haryana, Gurugram, Hisar, and NCR.",
   path: "/services",
   image: "/images/service-digital-marketing.jpg",
-  keywords: ["digital marketing services India", "SEO agency India", "Google Ads agency India"],
+  keywords: [
+    "marketing agency",
+    "ads agency",
+    "performance marketing",
+    "marketing agency Rohtak",
+    "ads agency Haryana",
+  ],
 });
 
 const engagement = [

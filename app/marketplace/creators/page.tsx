@@ -10,11 +10,11 @@ import { createMetadata } from "@/lib/seo";
 export const dynamic = "force-dynamic";
 
 export const metadata = createMetadata({
-  title: "Find local influencers in Rohtak",
+  title: "Find local influencers in Rohtak & Haryana",
   description:
-    "Search Instagram, YouTube and more creators by city, category, followers, engagement, and budget — starting in Rohtak, Haryana.",
+    "Search Instagram, YouTube and more creators by city, category, followers, engagement, and budget — Rohtak, Gurugram, Hisar, Haryana, and Delhi NCR.",
   path: "/marketplace/creators",
-  keywords: ["local influencers Rohtak", "find Instagram creators Haryana"],
+  keywords: ["local influencers Rohtak", "find Instagram creators Haryana", "influencers Gurugram", "influencers Hisar"],
 });
 
 export default async function CreatorsPage() {

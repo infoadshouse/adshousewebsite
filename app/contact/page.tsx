@@ -8,12 +8,12 @@ import { googleMapsSearchUrl, officeAddressLines, siteConfig } from "@/lib/site"
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Contact Ads House | Ads Agency in India",
+  title: "Contact Ads House | Ads Agency in Rohtak",
   description:
-    "Talk to Ads House about SEO, Google Ads, Meta ads, branding, websites, or influencer campaigns for Indian brands. Studio in Rohtak — we reply within one business day.",
+    "Talk to Ads House, an ads agency in Rohtak, about performance marketing, SEO, Google Ads, and Meta ads for Rohtak, Gurugram, Hisar, Haryana, and Delhi NCR.",
   path: "/contact",
   image: "/images/cta-studio.jpg",
-  keywords: ["contact Ads House", "hire digital marketing agency India"],
+  keywords: ["contact Ads House", "hire ads agency Rohtak", "marketing agency Haryana"],
 });
 
 const mapSrc = `https://maps.google.com/maps?q=${siteConfig.geo.latitude},${siteConfig.geo.longitude}&z=12&output=embed`;

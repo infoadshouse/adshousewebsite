@@ -25,16 +25,16 @@ const stack = [
 ];
 
 export const metadata = createMetadata({
-  title: "Web Development Company in India | Next.js Websites",
+  title: "Web Development in Rohtak | Ads House Haryana",
   description:
-    "Ads House web development in India: fast Next.js websites, SEO architecture, conversion design, and custom software. Studio in Rohtak.",
+    "Ads House web development in Rohtak: fast Next.js websites, SEO architecture, and conversion design for brands in Haryana, Gurugram, Hisar, and Delhi NCR.",
   path: "/web-development",
   image: "/images/service-web.jpg",
   keywords: [
-    "web development company India",
-    "website development India",
-    "Next.js agency India",
-    "custom software India",
+    "web development Rohtak",
+    "website development Haryana",
+    "Next.js agency Rohtak",
+    "ads agency Rohtak",
   ],
 });
 

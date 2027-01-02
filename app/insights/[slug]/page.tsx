@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/insights/[slug]">
     image: post.image,
     type: "article",
     publishedTime: post.date,
-    keywords: [post.category, "digital marketing India", "SEO India"],
+    keywords: [post.category, "ads agency Rohtak", "performance marketing", "marketing agency Haryana"],
   });
 }
 

@@ -160,9 +160,9 @@ export const services: Service[] = [
     image: "/images/service-brand.jpg",
     icon: "✦",
     h1: "Brand Building Agency in India",
-    seoTitle: "Brand Building Agency in India",
+    seoTitle: "Brand Building Agency in Rohtak, Haryana",
     seoDescription:
-      "Positioning, identity systems, and brand strategy for Indian businesses that need to stand out and charge more.",
+      "Brand building from Ads House in Rohtak: positioning, identity, and strategy for businesses in Haryana, Gurugram, Hisar, and Delhi NCR.",
     intro:
       "Most Indian brands are louder than they are clearer. We fix that. Brand building at Ads House is commercial work: category positioning, visual identity, verbal identity, and a story the market can repeat. If it does not help you win deals, raise prices, or earn loyalty, it is decoration.",
     intent:
@@ -211,9 +211,9 @@ export const services: Service[] = [
     image: "/images/service-performance.jpg",
     icon: "▲",
     h1: "Ads Agency for Google Ads & Meta in India",
-    seoTitle: "Google Ads & Meta Ads Agency in India",
+    seoTitle: "Performance Marketing Agency in Rohtak & NCR",
     seoDescription:
-      "Google Ads, Meta ads, and social media campaigns for Indian brands — planned around CAC, ROAS, and revenue.",
+      "Performance marketing from Ads House in Rohtak: Google Ads, Meta ads, and paid social for Rohtak, Gurugram, Hisar, Haryana, and Delhi NCR.",
     intro:
       "India is one of the most competitive paid-media markets in the world. Cheap traffic is easy. Profitable traffic is a craft. We plan, buy, and creative-test Google Ads, Meta ads, and social campaigns around unit economics — CAC, ROAS, LTV — so every rupee has a job.",
     intent:
@@ -270,9 +270,9 @@ export const services: Service[] = [
     image: "/images/service-seo.jpg",
     icon: "⌕",
     h1: "SEO Agency in India",
-    seoTitle: "SEO Agency in India",
+    seoTitle: "SEO Agency in Rohtak, Haryana & NCR",
     seoDescription:
-      "Technical SEO, content clusters, local SEO, and Google Business Profile work for Indian brands — planned to rank and convert.",
+      "SEO from Ads House in Rohtak: technical SEO, local search, and Google Business Profile work for Rohtak, Gurugram, Hisar, Haryana, and Delhi NCR.",
     intro:
       "SEO in India is not a US playbook with rupees swapped in. Queries are bilingual, competition is ruthless, and a slow website is invisible. Ads House builds search architecture for Google.in: commercial keyword clusters, Core Web Vitals, schema, local pack visibility for Rohtak and other cities, and content that a practitioner could have written. If it does not create pipeline, it is a hobby.",
     intent:
@@ -325,9 +325,9 @@ export const services: Service[] = [
     image: "/images/service-strategy.jpg",
     icon: "◎",
     h1: "Marketing Strategy Agency in India",
-    seoTitle: "Marketing Strategy Agency in India",
+    seoTitle: "Marketing Agency Strategy in Rohtak, Haryana",
     seoDescription:
-      "Positioning, channel mix, offers, and 90-day growth roadmaps that connect brand, performance, and product.",
+      "Marketing agency strategy from Ads House in Rohtak: positioning, channel mix, offers, and 90-day plans for brands in Haryana, Gurugram, Hisar, and Delhi NCR.",
     intro:
       "Strategy is not a 90-slide workshop. It is a set of choices: who you serve, what you say, where you show up, and what you will not do. We build marketing strategy that sales, product, and founders can run without us in the room.",
     intent:
@@ -380,9 +380,9 @@ export const services: Service[] = [
     image: "/images/service-web.jpg",
     icon: "◈",
     h1: "Website Development Company in India",
-    seoTitle: "Website Development Company in India",
+    seoTitle: "Website Development in Rohtak, Haryana & NCR",
     seoDescription:
-      "Fast, SEO-ready Next.js websites for Indian brands — conversion-focused development for D2C, SaaS, and service businesses.",
+      "Fast, SEO-ready Next.js websites from Ads House in Rohtak for brands in Haryana, Gurugram, Hisar, and Delhi NCR.",
     intro:
       "A website is not a brochure. It is your hardest-working salesperson. We design and engineer sites on Next.js with server-side rendering, Core Web Vitals discipline, and SEO architecture built for Google.in — then we wire every page to a conversion goal.",
     intent:
@@ -435,9 +435,9 @@ export const services: Service[] = [
     image: "/images/service-software.jpg",
     icon: "▣",
     h1: "Custom Software Development Agency in India",
-    seoTitle: "Custom Software Development in India",
+    seoTitle: "Custom Software Development in Rohtak, Haryana",
     seoDescription:
-      "CRMs, booking engines, dashboards, and digital products engineered to grow with your marketing.",
+      "CRMs, booking engines, dashboards, and digital products from Ads House in Rohtak, built for brands in Haryana, Gurugram, Hisar, and Delhi NCR.",
     intro:
       "Campaigns stall when the product or the ops stack cannot keep up. We build the software around the growth motion — lead systems, client portals, booking engines, dashboards — so marketing is not pouring demand into a leaky bucket.",
     intent:
@@ -490,9 +490,9 @@ export const services: Service[] = [
     image: "/images/service-creative.jpg",
     icon: "◈",
     h1: "Creative & Content Agency in India",
-    seoTitle: "Creative Agency in India",
+    seoTitle: "Creative Agency in Rohtak | Ads House Haryana",
     seoDescription:
-      "Campaign films, performance ads, social content, and brand stories made to stop the thumb and move a number.",
+      "Creative and performance ads from Ads House in Rohtak: films, social content, and brand stories for Haryana, Gurugram, Hisar, and Delhi NCR.",
     intro:
       "Creative is not a moodboard. In paid social, creative is the targeting. We produce brand films, statics, UGC-style ads, and always-on content with a simple brief: stop the thumb, then move the number.",
     intent:
@@ -545,9 +545,9 @@ export const services: Service[] = [
     image: "/images/service-marketplace.jpg",
     icon: "◉",
     h1: "Influencer Marketplace for Ads in India",
-    seoTitle: "Influencer Marketplace | Local Creator Ads",
+    seoTitle: "Influencer Marketplace | Ads House Rohtak & Haryana",
     seoDescription:
-      "Find local influencers by city, niche, followers, and budget. Post campaigns, apply, collaborate — or hire Ads House to run them.",
+      "Find local influencers in Rohtak, Gurugram, Hisar, Haryana, and Delhi NCR. Post campaigns, collaborate, or hire Ads House to run them.",
     intro:
       "Paid search and Meta ads are not the only way to buy attention in India. Local creators move footfall, orders, and trust — if you can find the right ones. Ads House Marketplace is our two-sided platform for influencer ads: businesses and agencies post campaigns; creators apply by location, niche, and budget; everyone collaborates in one place. Prefer not to manage it yourself? Hire Ads House as the agency on the platform.",
     intent:

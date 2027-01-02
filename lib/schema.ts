@@ -47,10 +47,22 @@ export function organizationSchema() {
     hasMap: googleMapsSearchUrl(),
     areaServed: [
       { "@type": "Country", name: "India" },
+      { "@type": "State", name: "Haryana" },
+      { "@type": "AdministrativeArea", name: "Delhi NCR" },
       {
         "@type": "City",
-        name: siteConfig.address.locality,
-        containedInPlace: { "@type": "State", name: siteConfig.address.region },
+        name: "Rohtak",
+        containedInPlace: { "@type": "State", name: "Haryana" },
+      },
+      {
+        "@type": "City",
+        name: "Gurugram",
+        containedInPlace: { "@type": "State", name: "Haryana" },
+      },
+      {
+        "@type": "City",
+        name: "Hisar",
+        containedInPlace: { "@type": "State", name: "Haryana" },
       },
     ],
     address: postalAddress(),
@@ -71,11 +83,14 @@ export function organizationSchema() {
       },
     ],
     knowsAbout: [
+      "Ads agency",
+      "Ad agency",
+      "Marketing agency",
+      "Performance marketing",
       "Digital marketing",
       "Search engine optimisation",
       "Google Ads",
       "Meta ads",
-      "Performance marketing",
       "Brand strategy",
       "Web development",
       "Influencer marketing",
@@ -133,7 +148,11 @@ export function localBusinessSchema() {
     })),
     areaServed: [
       { "@type": "Country", name: "India" },
-      { "@type": "City", name: siteConfig.address.locality },
+      { "@type": "State", name: "Haryana" },
+      { "@type": "AdministrativeArea", name: "Delhi NCR" },
+      { "@type": "City", name: "Rohtak" },
+      { "@type": "City", name: "Gurugram" },
+      { "@type": "City", name: "Hisar" },
     ],
   };
 }
@@ -229,7 +248,13 @@ export function serviceSchema(input: {
     image: absoluteMediaUrl(input.image),
     url: canonicalUrl(input.path),
     provider: { "@id": `${siteConfig.url}/#organization` },
-    areaServed: { "@type": "Country", name: "India" },
+    areaServed: [
+      { "@type": "State", name: "Haryana" },
+      { "@type": "AdministrativeArea", name: "Delhi NCR" },
+      { "@type": "City", name: "Rohtak" },
+      { "@type": "City", name: "Gurugram" },
+      { "@type": "City", name: "Hisar" },
+    ],
     serviceType: input.name,
   };
 }

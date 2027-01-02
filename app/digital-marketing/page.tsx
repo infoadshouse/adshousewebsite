@@ -68,16 +68,18 @@ const faqs = [
 ];
 
 export const metadata = createMetadata({
-  title: "Digital Marketing Agency in India | SEO, Google Ads, Meta",
+  title: "Marketing Agency in Rohtak | Performance Marketing & SEO",
   description:
-    "Ads House digital marketing in India: SEO, Google Ads, Meta ads, brand, strategy, and creative. Studio in Rohtak, campaigns nationwide.",
+    "Ads House is a marketing agency in Rohtak, Haryana: performance marketing, SEO, Google Ads, Meta ads, and brand. Serving Gurugram, Hisar, Delhi NCR, and Haryana.",
   path: "/digital-marketing",
   image: "/images/service-digital-marketing.jpg",
   keywords: [
-    "digital marketing agency India",
-    "SEO agency India",
-    "Google Ads agency India",
-    "Meta ads agency India",
+    "marketing agency",
+    "marketing agency Rohtak",
+    "performance marketing",
+    "ads agency Rohtak",
+    "marketing agency Haryana",
+    "marketing agency NCR",
   ],
 });
 

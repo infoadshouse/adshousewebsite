@@ -36,6 +36,7 @@ export const metadata: Metadata = {
     template: "%s | Ads House",
   },
   description: siteConfig.description,
+  keywords: [...siteConfig.keywords],
   applicationName: siteConfig.name,
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
