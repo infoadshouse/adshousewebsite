@@ -20,6 +20,21 @@ const caseStudySchema = new Schema(
       default: [],
     },
     story: { type: [String], default: [] },
+    period: { type: String, default: "" },
+    periodLabel: { type: String, default: "" },
+    campaignContext: { type: String, default: "" },
+    baseline: { type: String, default: "" },
+    measurement: { type: String, default: "" },
+    comparisons: {
+      type: [
+        {
+          metric: { type: String, default: "" },
+          baseline: { type: String, default: "" },
+          result: { type: String, default: "" },
+        },
+      ],
+      default: [],
+    },
     published: { type: Boolean, default: true, index: true },
   },
   { timestamps: true },

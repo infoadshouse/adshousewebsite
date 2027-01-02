@@ -22,6 +22,12 @@ type CaseForm = {
   services: string[];
   stats: { label: string; value: string }[];
   story: string[];
+  period?: string;
+  periodLabel?: string;
+  campaignContext?: string;
+  baseline?: string;
+  measurement?: string;
+  comparisons?: { metric: string; baseline: string; result: string }[];
   published?: boolean;
 };
 
@@ -45,6 +51,14 @@ export function CaseStudyEditor({ initial }: { initial?: CaseForm | null }) {
     services: (initial?.services ?? []).join(", "),
     stats: (initial?.stats ?? []).map((row) => `${row.label}|${row.value}`).join("\n"),
     story: (initial?.story ?? []).join("\n\n"),
+    period: initial?.period ?? "",
+    periodLabel: initial?.periodLabel ?? "",
+    campaignContext: initial?.campaignContext ?? "",
+    baseline: initial?.baseline ?? "",
+    measurement: initial?.measurement ?? "",
+    comparisons: (initial?.comparisons ?? [])
+      .map((row) => `${row.metric}|${row.baseline}|${row.result}`)
+      .join("\n"),
     published: initial?.published !== false,
   });
 
@@ -58,6 +72,12 @@ export function CaseStudyEditor({ initial }: { initial?: CaseForm | null }) {
         services: form.services,
         stats: form.stats,
         story: form.story,
+        period: form.period,
+        periodLabel: form.periodLabel,
+        campaignContext: form.campaignContext,
+        baseline: form.baseline,
+        measurement: form.measurement,
+        comparisons: form.comparisons,
       };
       if (initial?.id) {
         await api(`/api/admin/work/${initial.id}`, { method: "PATCH", json: payload });
@@ -84,6 +104,31 @@ export function CaseStudyEditor({ initial }: { initial?: CaseForm | null }) {
         <Field label="Year" value={form.year} onChange={(year) => setForm({ ...form, year })} />
       </div>
       <div className="grid gap-4 sm:grid-cols-2">
+        <Field
+          label="Time period"
+          value={form.period}
+          onChange={(period) => setForm({ ...form, period })}
+          placeholder="90 days in 2026"
+        />
+        <Field
+          label="Short period label"
+          value={form.periodLabel}
+          onChange={(periodLabel) => setForm({ ...form, periodLabel })}
+          placeholder="90 days · 2026"
+        />
+      </div>
+      <Area
+        label="Campaign context"
+        value={form.campaignContext}
+        onChange={(campaignContext) => setForm({ ...form, campaignContext })}
+      />
+      <Area label="Baseline" value={form.baseline} onChange={(baseline) => setForm({ ...form, baseline })} />
+      <Area
+        label="Measurement"
+        value={form.measurement}
+        onChange={(measurement) => setForm({ ...form, measurement })}
+      />
+      <div className="grid gap-4 sm:grid-cols-2">
         <Field label="Metric" value={form.metric} onChange={(metric) => setForm({ ...form, metric })} placeholder="+187%" />
         <Field label="Metric label" value={form.metricLabel} onChange={(metricLabel) => setForm({ ...form, metricLabel })} placeholder="qualified leads" />
       </div>
@@ -92,6 +137,11 @@ export function CaseStudyEditor({ initial }: { initial?: CaseForm | null }) {
       <Area label="Result" value={form.result} onChange={(result) => setForm({ ...form, result })} />
       <Field label="Services (comma separated)" value={form.services} onChange={(services) => setForm({ ...form, services })} placeholder="Brand Building, SEO" />
       <Area label="Stats (one per line: Label|Value)" value={form.stats} onChange={(stats) => setForm({ ...form, stats })} />
+      <Area
+        label="Comparisons (one per line: Metric|Baseline|Result)"
+        value={form.comparisons}
+        onChange={(comparisons) => setForm({ ...form, comparisons })}
+      />
       <CmsMediaField label="Cover image or video" value={form.image} onChange={(image) => setForm({ ...form, image })} onError={setError} />
       <Area label="Story (blank line between paragraphs)" value={form.story} onChange={(story) => setForm({ ...form, story })} rows={10} />
       <label className="flex items-center gap-2 text-sm">

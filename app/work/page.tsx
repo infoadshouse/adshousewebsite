@@ -58,15 +58,22 @@ export default async function WorkPage() {
             whether the first lever is ads, SEO, or the website.
           </p>
           <p>
-            Each case study names the client, the city, the constraint, and the result. A boutique
-            that needed walk-ins is a different job from a clinic that needed booked appointments
-            or a coaching centre that needed qualified enquiries. Read the story for the lever we
-            pulled, then decide whether your account has the same bottleneck.
+            Each case study names the client, the city, the campaign context, the time period, the
+            baseline, and the measurable result. A boutique that needed walk-ins is a different job
+            from a clinic that needed booked appointments or a coaching centre that needed
+            qualified enquiries. Read the story for the lever we pulled, then decide whether your
+            account has the same bottleneck.
           </p>
           <p>
-            Metrics describe that engagement. They are not a guarantee for the next brand. If you
-            want a diagnosis on a live account, send the site, the city, and the number that has
-            to move. The Rohtak studio replies within one business day.
+            The{" "}
+            <Link href="/work/methodology" className="text-sky hover:underline">
+              measurement methodology
+            </Link>{" "}
+            explains how those numbers are defined. Absolute starting counts appear only when they
+            were part of the published record. Metrics describe that engagement. They are not a
+            guarantee for the next brand. If you want a diagnosis on a live account, send the site,
+            the city, and the number that has to move. The Rohtak studio replies within one
+            business day.
           </p>
         </div>
       </section>
@@ -87,7 +94,7 @@ export default async function WorkPage() {
             </div>
             <div className="flex flex-col justify-center p-6 md:p-8">
               <p className="text-xs uppercase tracking-[0.2em] text-sky">
-                {item.client} · {item.location} · {item.year}
+                {item.client} · {item.location} · {item.periodLabel || item.year}
               </p>
               <p className="mt-2 text-xs text-muted">
                 {siteConfig.name} · Founded {siteConfig.foundingYear} · {siteConfig.address.locality}

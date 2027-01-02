@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+import { evidenceForSlug, parseComparisons } from "@/lib/case-study-evidence";
 import {
   caseStudies as staticCaseStudies,
   insights as staticInsights,
@@ -57,9 +58,12 @@ function asCaseStudy(doc: Record<string, unknown>): CaseStudy & { id?: string; p
         return { label: String(row.label ?? ""), value: String(row.value ?? "") };
       })
     : [];
+  const slug = String(doc.slug ?? "");
+  const fallback = evidenceForSlug(slug);
+  const storedComparisons = parseComparisons(doc.comparisons);
   return {
     id: String(doc._id ?? ""),
-    slug: String(doc.slug ?? ""),
+    slug,
     client: String(doc.client ?? ""),
     industry: String(doc.industry ?? ""),
     location: String(doc.location ?? ""),
@@ -74,6 +78,12 @@ function asCaseStudy(doc: Record<string, unknown>): CaseStudy & { id?: string; p
     services: Array.isArray(doc.services) ? doc.services.map(String) : [],
     stats,
     story: Array.isArray(doc.story) ? doc.story.map(String) : [],
+    period: String(doc.period || fallback.period),
+    periodLabel: String(doc.periodLabel || fallback.periodLabel),
+    campaignContext: String(doc.campaignContext || fallback.campaignContext),
+    baseline: String(doc.baseline || fallback.baseline),
+    measurement: String(doc.measurement || fallback.measurement),
+    comparisons: storedComparisons.length ? storedComparisons : fallback.comparisons,
     published: doc.published !== false,
   };
 }
@@ -129,21 +139,50 @@ async function seedInsightsIfEmpty() {
   );
 }
 
+async function backfillCaseStudyEvidence() {
+  for (const item of staticCaseStudies) {
+    await CaseStudyModel.updateOne(
+      {
+        slug: item.slug,
+        $or: [{ period: { $exists: false } }, { period: "" }, { period: null }],
+      },
+      {
+        $set: {
+          period: item.period,
+          periodLabel: item.periodLabel,
+          campaignContext: item.campaignContext,
+          baseline: item.baseline,
+          measurement: item.measurement,
+          comparisons: item.comparisons,
+        },
+      },
+    );
+    await CaseStudyModel.updateOne(
+      {
+        slug: item.slug,
+        $or: [{ periodLabel: { $exists: false } }, { periodLabel: "" }, { periodLabel: null }],
+      },
+      { $set: { periodLabel: item.periodLabel } },
+    );
+  }
+}
+
 async function seedCaseStudiesIfEmpty() {
-  await runSeed("work", () =>
-    insertIfEmpty(
+  await runSeed("work", async () => {
+    await insertIfEmpty(
       () => CaseStudyModel.countDocuments(),
       () =>
         CaseStudyModel.insertMany(
           staticCaseStudies.map((item) => ({ ...item, year: publicYear(item.year), published: true })),
           { ordered: false },
         ),
-    ),
-  );
-  await CaseStudyModel.updateMany(
-    { $or: [{ year: { $exists: false } }, { year: "" }, { year: { $lt: "2026" } }] },
-    { $set: { year: "2026" } },
-  );
+    );
+    await CaseStudyModel.updateMany(
+      { $or: [{ year: { $exists: false } }, { year: "" }, { year: { $lt: "2026" } }] },
+      { $set: { year: "2026" } },
+    );
+    await backfillCaseStudyEvidence();
+  });
 }
 
 async function seedTestimonialsIfEmpty() {

@@ -1,3 +1,7 @@
+import {
+  evidenceForSlug,
+  type CaseStudyEvidence,
+} from "@/lib/case-study-evidence";
 import { unsplashPortraits, unsplashWork } from "@/lib/unsplash";
 
 export type Service = {
@@ -33,7 +37,7 @@ export type CaseStudy = {
   services: string[];
   stats: { label: string; value: string }[];
   story: string[];
-};
+} & CaseStudyEvidence;
 
 export type Testimonial = {
   name: string;
@@ -590,7 +594,7 @@ export const services: Service[] = [
   },
 ];
 
-export const caseStudies: CaseStudy[] = [
+const caseStudyRecords: Omit<CaseStudy, keyof CaseStudyEvidence>[] = [
   {
     slug: "house-of-aari",
     client: "House of Aari",
@@ -997,6 +1001,11 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
 ];
+
+export const caseStudies: CaseStudy[] = caseStudyRecords.map((item) => ({
+  ...item,
+  ...evidenceForSlug(item.slug),
+}));
 
 export const testimonials: Testimonial[] = [
   {

@@ -13,7 +13,7 @@ export const siteConfig = {
   phoneHref: "tel:+918708892875",
   whatsapp: "https://wa.me/918708892875",
   foundingYear: 2026,
-  contentUpdated: "2026-09-17",
+  contentUpdated: "2027-01-02",
   alternateNames: ["Adshouse", "adshouse.in"],
   address: {
     street: "",

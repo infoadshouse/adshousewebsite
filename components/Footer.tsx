@@ -51,6 +51,11 @@ export function Footer() {
                 Testimonials
               </Link>
             </li>
+            <li>
+              <Link href="/work/methodology" className="text-sm text-white/80 hover:text-white">
+                Case study methodology
+              </Link>
+            </li>
           </ul>
         </div>
 

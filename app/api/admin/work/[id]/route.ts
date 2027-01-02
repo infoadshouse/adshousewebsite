@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { requireAdminApi } from "@/lib/admin";
+import { parseComparisons } from "@/lib/case-study-evidence";
 import { paragraphsFromText, uniqueContentSlug } from "@/lib/content";
 import { publicYear } from "@/lib/data";
 import { MEDIA_URL_MAX } from "@/lib/media";
@@ -64,6 +65,12 @@ export async function PATCH(request: Request, { params }: Params) {
   if (data.stats !== undefined) current.set("stats", parseStats(data.stats));
   if (typeof data.story === "string") current.story = paragraphsFromText(data.story);
   if (Array.isArray(data.story)) current.story = data.story.map((item) => asString(item, 8000)).filter(Boolean);
+  if (typeof data.period === "string") current.period = asString(data.period, 160);
+  if (typeof data.periodLabel === "string") current.periodLabel = asString(data.periodLabel, 40);
+  if (typeof data.campaignContext === "string") current.campaignContext = asString(data.campaignContext, 4000);
+  if (typeof data.baseline === "string") current.baseline = asString(data.baseline, 4000);
+  if (typeof data.measurement === "string") current.measurement = asString(data.measurement, 4000);
+  if (data.comparisons !== undefined) current.set("comparisons", parseComparisons(data.comparisons));
   if (typeof data.slug === "string" || typeof data.client === "string" || typeof data.title === "string") {
     current.slug = await uniqueContentSlug(
       CaseStudy,

@@ -58,9 +58,12 @@ Ads House is a digital marketing and ads agency in India, trusted by 50+ clients
 ## Insights
 ${items}
 
+## Work
+- Case studies: ${siteConfig.url}/work
+- Measurement methodology: ${siteConfig.url}/work/methodology
+
 ## Optional
 - Contact: ${siteConfig.url}/contact
-- Work: ${siteConfig.url}/work
 `;
 
   return new NextResponse(body, {

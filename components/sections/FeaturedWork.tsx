@@ -19,7 +19,8 @@ export async function FeaturedWork({ limit = 3 }: { limit?: number }) {
               Proof over promises.
             </h2>
             <p className="mt-4 text-lg text-muted">
-            Client. Challenge. Solution. Result — published work from {trustProof.line.toLowerCase()}.
+            Campaign context, time period, baseline, and measurable result — published work from{" "}
+            {trustProof.line.toLowerCase()}.
 
             </p>
           </div>

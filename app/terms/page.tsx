@@ -35,9 +35,10 @@ export default function TermsPage() {
         <p>Last updated: 14 August 2026. Operated by {siteConfig.name}, {officeAddressLines().join(", ")}.</p>
         <h2 className="font-display text-2xl font-bold text-sky-dark">The website</h2>
         <p>
-          Content on this site is for information. Case studies and metrics describe client work;
-          they are not a guarantee of the same result for every brand. Rankings on Google cannot be
-          sold or guaranteed.
+          Content on this site is for information. Case studies and metrics describe client work,
+          including the published campaign context, time period, baseline, and result. They are
+          not a guarantee of the same result for every brand. Rankings on Google cannot be sold
+          or guaranteed.
         </p>
         <h2 className="font-display text-2xl font-bold text-sky-dark">Enquiries</h2>
         <p>

@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { requireAdminApi } from "@/lib/admin";
+import { parseComparisons } from "@/lib/case-study-evidence";
 import { listCaseStudies, paragraphsFromText, uniqueContentSlug } from "@/lib/content";
 import { publicYear } from "@/lib/data";
 import { MEDIA_URL_MAX } from "@/lib/media";
@@ -68,6 +69,12 @@ export async function POST(request: Request) {
     services: asStringArray(typeof data.services === "string" ? String(data.services).split(",") : data.services, 12),
     stats: parseStats(data.stats),
     story,
+    period: asString(data.period, 160),
+    periodLabel: asString(data.periodLabel, 40),
+    campaignContext: asString(data.campaignContext, 4000),
+    baseline: asString(data.baseline, 4000),
+    measurement: asString(data.measurement, 4000),
+    comparisons: parseComparisons(data.comparisons),
     published: data.published !== false,
   });
   return NextResponse.json({ ok: true, caseStudy: { id: String(created._id), slug: created.slug } }, { status: 201 });

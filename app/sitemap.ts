@@ -54,6 +54,7 @@ function coreRoutes(updated: Date): MetadataRoute.Sitemap {
     page("/web-development", updated, "weekly", 0.9),
     page("/ai-agents", updated, "weekly", 0.9),
     page("/work", updated, "weekly", 0.9),
+    page("/work/methodology", updated, "monthly", 0.7),
     page("/locations", updated, "weekly", 0.9),
     page("/about", updated, "monthly", 0.7),
     page("/insights", updated, "weekly", 0.8),
