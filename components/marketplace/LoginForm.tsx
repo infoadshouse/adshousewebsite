@@ -72,8 +72,6 @@ export function LoginForm() {
               type="button"
               className="rounded-full border border-line px-3 py-1.5 text-xs font-semibold text-sky-dark hover:border-sky hover:text-sky"
               onClick={() => {
-                setEmail(account.email);
-                setPassword(DEMO_PASSWORD);
                 setError("");
                 void submit(undefined, { email: account.email, password: DEMO_PASSWORD });
               }}
