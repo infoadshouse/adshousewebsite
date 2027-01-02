@@ -2,13 +2,6 @@ export const DEMO_PASSWORD = "Demo@12345";
 
 export const DEMO_ACCOUNTS = [
   {
-    role: "admin" as const,
-    label: "Admin",
-    email: "admin@adshouse.in",
-    name: "Ads House Admin",
-    description: "Platform overview, users, and all campaigns",
-  },
-  {
     role: "creator" as const,
     label: "Creator",
     email: "rahul@demo.adshouse.in",
